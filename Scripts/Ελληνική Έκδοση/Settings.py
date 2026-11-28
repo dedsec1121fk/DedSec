@@ -2779,7 +2779,6 @@ def show_credits():
                 {_('Credits').upper()}
 =======================================
 Creator: dedsec1121fk
-Help By: zyxen.gr Systems Engineered
 Art Artists: Christina Chatzidimitriou, 3A
 Legal Documents: Lampros Spyrou
 Discord Server Maintenance: Talha
@@ -6894,7 +6893,6 @@ def settings_meta():
         'prompt_username': load_config().get('display_name') or 'DedSec',
         'credits': {
             'creator': 'dedsec1121fk',
-            'help_by': 'zyxen.gr Systems Engineered',
             'art_artists': 'Christina Chatzidimitriou',
             'legal_documents': 'Lampros Spyrou',
             'discord_server_maintenance': 'Talha',
@@ -13792,7 +13790,6 @@ INDEX_HTML = r"""
           <div class="panel">
             <div class="settings-section-title" id="creditsTitle">Credits</div>
             <div class="subtle" id="creditsBlock">Creator: dedsec1121fk
-Help By: zyxen.gr Systems Engineered
 Art Artists: Christina Chatzidimitriou
 Legal Documents: Lampros Spyrou
 Discord Server Maintenance: Talha
