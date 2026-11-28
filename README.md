@@ -308,7 +308,7 @@ The menu uses the same Python interpreter that launched Settings, so desktop aut
 - **Change Menu Style:** lets you switch between **List Style**, **Grid Style**, **Choose By Number**, and **DedSec OS**. The selected style is saved so the project opens the same way next time.
 - **Menu Auto-Start:** enables or disables automatic DedSec menu startup when Termux opens, depending on whether you want Termux to boot straight into the project menu or stay as a normal shell.
 - **Choose Language / Επιλέξτε Γλώσσα:** saves the preferred language in `~/Language.json` and hides or shows the Greek folder depending on whether English or Greek is selected.
-- **Credits:** displays the project creator, art artists, legal document credit, Discord server maintenance credit, and past help credits.
+- **Credits:** displays the project creator, art artists, legal document credit, and Discord server maintenance credit.
 - **Uninstall DedSec Project:** restores backed-up Termux configuration when possible, removes project configuration files, cleans startup changes, and gives the final command needed to remove the project folder safely.
 - **Exit:** closes Settings.py and returns you to Termux.
 
@@ -2369,7 +2369,6 @@ Get in touch with our team and meet the talented people behind the DedSec Projec
 ### Credits
 
 * **Creator:** dedsec1121fk
-* **Help By:** zyxen.gr Systems Engineered
 * **Art Artists:** Christina Chatzidimitriou, 3A
 * **Legal Documents:** Lampros Spyrou
 * **Discord Server Maintenance:** Talha
@@ -2663,7 +2662,7 @@ cd ~/DedSec && bash Setup.sh --update-only
 - **Change Menu Style:** επιτρέπει αλλαγή ανάμεσα σε **List Style**, **Grid Style**, **Choose By Number** και **DedSec OS**. Το επιλεγμένο style αποθηκεύεται ώστε το project να ανοίγει με τον ίδιο τρόπο την επόμενη φορά.
 - **Menu Auto-Start:** ενεργοποιεί ή απενεργοποιεί την αυτόματη εκκίνηση του DedSec menu όταν ανοίγει το Termux, ανάλογα με το αν θέλεις το Termux να μπαίνει κατευθείαν στο project menu ή να μένει σαν κανονικό shell.
 - **Choose Language / Επιλέξτε Γλώσσα:** αποθηκεύει την προτιμώμενη γλώσσα στο `~/Language.json` και κρύβει ή εμφανίζει τον ελληνικό φάκελο ανάλογα με το αν επιλεγεί English ή Greek.
-- **Credits:** εμφανίζει creator, art artists, legal document credit, Discord server maintenance credit και past help credits.
+- **Credits:** εμφανίζει creator, art artists, legal document credit, Discord server maintenance credit.
 - **Uninstall DedSec Project:** επαναφέρει backed-up Termux configuration όπου γίνεται, αφαιρεί project configuration files, καθαρίζει startup αλλαγές και δίνει την τελική εντολή για ασφαλή αφαίρεση του project folder.
 - **Exit:** κλείνει το Settings.py και σε επιστρέφει στο Termux.
 
@@ -4197,7 +4196,6 @@ cd ~/DedSec && bash Setup.sh --update-only
 ### Συντελεστές
 
 * **Creator:** dedsec1121fk
-* **Help By:** zyxen.gr Systems Engineered
 * **Art Artists:** Christina Chatzidimitriou, 3A
 * **Legal Documents:** Lampros Spyrou
 * **Discord Server Maintenance:** Talha
