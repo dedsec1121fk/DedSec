@@ -85,6 +85,13 @@ jobs:
               a['url']=target
               a.pop('sourceTag',None)
           check(url.startswith('https://uploads.github.com/'),'Invalid origin')
+          # Preserve maintained bilingual documentation when rerunning this exact release.
+          existing=Path('Apps/apps-downloads.json')
+          if existing.exists():
+              previous=json.loads(existing.read_text())
+              if previous.get('releaseTag')==tag and {(a['filename'],a['sha256'],a['url']) for a in previous['assets']}=={(a['filename'],a['sha256'],a['url']) for a in rows} and '<a id="english"></a>' in Path('Apps/README.md').read_text():
+                  print('Existing detailed bilingual Apps catalog preserved.',flush=True)
+                  raise SystemExit(0)
           root=Path('Apps');root.mkdir(exist_ok=True)
           (root/'Android').mkdir(exist_ok=True);(root/'Linux').mkdir(exist_ok=True)
           release=f'https://github.com/{repo}/releases/tag/{tag}'
