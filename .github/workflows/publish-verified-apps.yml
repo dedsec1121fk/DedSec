@@ -1,0 +1,117 @@
+name: Mirror verified Android and Linux release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/verified-apps-release.json]
+permissions:
+  contents: write
+concurrency:
+  group: verified-apps-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download exact verified files, mirror release, and publish Apps catalog
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,re,subprocess,tempfile
+          from pathlib import Path
+          from urllib.parse import quote
+          def run(*a): subprocess.run(a,check=True)
+          def api(path): return json.loads(subprocess.check_output(['gh','api',path],text=True))
+          def check(v,message):
+              if not v: raise RuntimeError(message)
+          repo=os.environ['GITHUB_REPOSITORY']
+          check(repo=='dedsec1121fk/DedSec','Wrong destination')
+          cfg=json.loads(Path('.github/verified-apps-release.json').read_text())
+          rows=cfg['assets']; tag=cfg['tag']; rid=cfg['releaseId']
+          check(len(rows)==25 and len({a['filename'] for a in rows})==25,'Incomplete manifest')
+          def digest(path):
+              h=hashlib.sha256()
+              with path.open('rb') as f:
+                  for chunk in iter(lambda:f.read(1024*1024),b''): h.update(chunk)
+              return h.hexdigest()
+          def uploaded():
+              return {a['name']:a for a in api(f'repos/{repo}/releases/{rid}/assets?per_page=100')}
+          def valid(a,row):
+              return a and a['state']=='uploaded' and a['size']==row['bytes'] and a.get('digest')=='sha256:'+row['sha256']
+          rel=api(f'repos/{repo}/releases/{rid}')
+          check(rel['tag_name']==tag,'Wrong destination release')
+          url=rel['upload_url'].split('{',1)[0]
+          check(url.startswith('https://uploads.github.com/repos/dedsec1121fk/DedSec/'),'Invalid upload origin')
+          def put(path,row):
+              existing=uploaded().get(row['filename'])
+              if existing:
+                  check(valid(existing,row),'Existing asset has different bytes: '+row['filename']);return
+              response=subprocess.check_output(['curl','--silent','--show-error','--fail-with-body','--max-time','600','-X','POST','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],'-H','Content-Type: application/octet-stream','--data-binary','@'+str(path),url+'?name='+quote(row['filename'],safe='')])
+              check(valid(json.loads(response),row),'Uploaded asset digest mismatch: '+row['filename'])
+          with tempfile.TemporaryDirectory() as tmp:
+              for row in rows:
+                  name=row['filename']
+                  check(re.fullmatch(r'[A-Za-z0-9_.-]+',name) and re.fullmatch(r'[a-f0-9]{64}',row['sha256']) and row['url'].startswith('https://github.com/dedsec1121fk/Android-Apps/releases/download/'),'Untrusted manifest')
+                  existing=uploaded().get(name)
+                  if existing:
+                      check(valid(existing,row),'Existing asset mismatch: '+name)
+                  else:
+                      p=Path(tmp)/name
+                      run('curl','--fail','--location','--silent','--show-error','--retry','3','--max-time','600','-o',str(p),row['url'])
+                      check(p.stat().st_size==row['bytes'] and digest(p)==row['sha256'],'Source digest mismatch: '+name)
+                      put(p,row);p.unlink()
+                  print('Verified destination:',name,flush=True)
+              sums=Path(tmp)/'SHA256SUMS.txt'
+              sums.write_text(''.join(a['sha256']+'  '+a['filename']+'\n' for a in rows))
+              checksum={'filename':sums.name,'bytes':sums.stat().st_size,'sha256':digest(sums)}
+              put(sums,checksum)
+              actual=uploaded()
+              check(all(valid(actual.get(a['filename']),a) for a in rows+[checksum]),'Destination assets incomplete')
+          if rel['draft']:
+              run('gh','api','--method','PATCH',f'repos/{repo}/releases/{rid}','-F','draft=false','-F','prerelease=true','-f','make_latest=false','--silent')
+          rel=api(f'repos/{repo}/releases/{rid}')
+          check(not rel['draft'] and rel['tag_name']==tag,'Release not published')
+          actual=uploaded()
+          for a in rows:
+              target=f'https://github.com/{repo}/releases/download/{tag}/{a["filename"]}'
+              check(valid(actual.get(a['filename']),a) and actual[a['filename']]['browser_download_url']==target,'Release asset URL mismatch')
+              # Public, unauthenticated range request; never pass the GH token.
+              headers=subprocess.check_output(['curl','--fail','--silent','--show-error','--location','--head','--retry','3','--max-time','60',target],text=True)
+              check(re.search(r'(?im)^content-length:\s*'+str(a['bytes'])+r'\s*$',headers),'Public length mismatch: '+a['filename'])
+              a['url']=target
+              a.pop('sourceTag',None)
+          check(url.startswith('https://uploads.github.com/'),'Invalid origin')
+          root=Path('Apps');root.mkdir(exist_ok=True)
+          (root/'Android').mkdir(exist_ok=True);(root/'Linux').mkdir(exist_ok=True)
+          release=f'https://github.com/{repo}/releases/tag/{tag}'
+          sumsurl=f'https://github.com/{repo}/releases/download/{tag}/SHA256SUMS.txt'
+          def table(items):
+              return '\n'.join(['| Application / Εφαρμογή | Download / Λήψη | SHA-256 |','|---|---|---|']+[f"| {a['label']} | [{a['filename']}]({a['url']}) | `{a['sha256']}` |" for a in items])
+          intro=f'# DedSec Apps / Εφαρμογές DedSec\n\n[Release / Έκδοση]({release}) · [SHA256SUMS.txt]({sumsurl})\n\nVerified TEST packages; physical-device and complete feature-parity certification remain outstanding. / Επαληθευμένα δοκιμαστικά πακέτα· εκκρεμούν δοκιμές σε πραγματικές συσκευές.\n'
+          for platform in ['Android','Linux']:
+              detail='Launcher 3.3.69 ARM64; individual APKs are earlier TEST releases. / Launcher 3.3.69 ARM64· τα μεμονωμένα APK είναι προηγούμενες δοκιμαστικές εκδόσεις.' if platform=='Android' else 'Install the shared amd64 runtime before individual DEBs. / Εγκαταστήστε το κοινό amd64 runtime πριν τα μεμονωμένα DEB.'
+              (root/platform/'README.md').write_text(intro+'\n## '+platform+'\n\n'+detail+'\n\n'+table([a for a in rows if a['platform']==platform])+'\n')
+          (root/'README.md').write_text(intro+'\n## Android\n\n[Android downloads / Λήψεις Android](Android/README.md)\n\n'+table([a for a in rows if a['platform']=='Android'])+'\n\n## Linux\n\n[Linux downloads / Λήψεις Linux](Linux/README.md)\n\n'+table([a for a in rows if a['platform']=='Linux'])+'\n')
+          (root/'SHA256SUMS.txt').write_text(''.join(a['sha256']+'  '+a['filename']+'\n' for a in rows))
+          (root/'apps-downloads.json').write_text(json.dumps({'schema':1,'channel':'test','launcherVersion':'3.3.69','linuxVersion':'0.2.3','releaseTag':tag,'assets':rows},indent=2,ensure_ascii=False)+'\n')
+          readme=Path('README.md');s=readme.read_text()
+          matches=list(re.finditer(r'(?ms)^### Mobile Apps\s*\n.*?(?=^---\s*$)',s))
+          if len(matches)==2:
+              for i,m in reversed(list(enumerate(matches))):
+                  label='[Εφαρμογές Android και Linux](Apps/README.md)' if i else '[Android and Linux downloads](Apps/README.md)'
+                  s=s[:m.start()]+'### Apps\n\n'+label+'\n\n'+s[m.end():]
+          else:
+              check(len(matches)==0 and s.count('(Apps/README.md)')>=2,'Unexpected README layout')
+          s=re.sub(r"(?s)<details>\s*<summary>APK's</summary>.*?</details>",'<details>\n<summary>Apps</summary>\n\n[Android and Linux / Android και Linux](Apps/README.md)\n\n</details>',s)
+          readme.write_text(s)
+          run('git','diff','--check')
+          run('git','add','Apps','README.md')
+          if subprocess.run(['git','diff','--cached','--quiet']).returncode:
+              run('git','-c','user.name=DedSec Release','-c','user.email=actions@users.noreply.github.com','commit','-m','Publish verified Android and Linux downloads in Apps')
+              run('git','push','origin','main')
+          print('All 25 public DedSec release assets and Apps catalog verified.',flush=True)
+          PY
