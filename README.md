@@ -374,11 +374,9 @@ This page is the map of the project: what each tool does, why it exists, and wha
 
 **Total listed on tools page:** 88 tools
 
-### Mobile Apps
+### Apps
 
-You can now download selected DedSec Project apps directly as Android APKs without needing Termux. The `APK's/` folder keeps the latest stable standalone build for each available app.
-
-- **ButSystem v1.0.0 — Universal APK (Android 8.0+):** [Download ButSystem APK](https://github.com/dedsec1121fk/DedSec/raw/refs/heads/main/APK%27s/ButSystem/ButSystem-v1.0.0-universal.apk)
+[Android and Linux downloads](Apps/README.md)
 
 ---
 <a id="developer-base"></a>
@@ -2004,21 +2002,9 @@ These scripts are educational simulations intended to help users recognize socia
 
 
 <details>
-<summary>APK's</summary>
+<summary>Apps</summary>
 
-**What It Helps With:** Downloading the current stable standalone Android app build directly from the DedSec Project repository.
-
-**Description:** The `APK's/` folder contains stable standalone Android applications distributed with the DedSec Project. The current build is **ButSystem v1.0.0 Universal APK** for Android 8.0 and newer.
-
-**Repository Location:** `APK's/ButSystem/ButSystem-v1.0.0-universal.apk`
-
-**Platform Support:**
-- **Termux / Android:** Installable on Android 8.0+.
-- **Ubuntu:** The APK can be downloaded or copied, but it is not a native Linux application.
-- **Kali Linux:** The APK can be downloaded or copied, but it is not a native Linux application.
-- **Linux Mint:** The APK can be downloaded or copied, but it is not a native Linux application.
-
-[Download ButSystem APK](https://github.com/dedsec1121fk/DedSec/raw/refs/heads/main/APK%27s/ButSystem/ButSystem-v1.0.0-universal.apk)
+[Android and Linux / Android και Linux](Apps/README.md)
 
 </details>
 
@@ -2729,11 +2715,9 @@ cd ~/DedSec && bash Setup.sh --update-only
 **Συνολικά καταχωρημένα στη σελίδα εργαλείων:** 88 εργαλεία
 
 ---
-### Mobile Apps
+### Apps
 
-Μπορείς πλέον να κατεβάσεις επιλεγμένες εφαρμογές του DedSec Project απευθείας ως Android APK χωρίς να χρειάζεται Termux. Ο φάκελος `APK's/` κρατά την πιο πρόσφατη σταθερή standalone έκδοση για κάθε διαθέσιμη εφαρμογή.
-
-- **ButSystem v1.0.0 — Universal APK (Android 8.0+):** [Λήψη ButSystem APK](https://github.com/dedsec1121fk/DedSec/raw/refs/heads/main/APK%27s/ButSystem/ButSystem-v1.0.0-universal.apk)
+[Εφαρμογές Android και Linux](Apps/README.md)
 
 ---
 <a id="greek-developer-base"></a>
@@ -3909,21 +3893,9 @@ cd ~/DedSec && bash Setup.sh --update-only
 
 
 <details>
-<summary>APK's</summary>
+<summary>Apps</summary>
 
-**Τι Βοηθά Να Λύσεις:** Λήψη της τρέχουσας σταθερής standalone έκδοσης Android app απευθείας από το repository του DedSec Project.
-
-**Περιγραφή:** Ο φάκελος `APK's/` περιέχει σταθερές standalone εφαρμογές Android που διανέμονται με το DedSec Project. Η τρέχουσα έκδοση είναι το **ButSystem v1.0.0 Universal APK** για Android 8.0 και νεότερο.
-
-**Τοποθεσία Στο Repository:** `APK's/ButSystem/ButSystem-v1.0.0-universal.apk`
-
-**Υποστήριξη Πλατφόρμας:**
-- **Termux / Android:** Εγκαθίσταται σε Android 8.0+.
-- **Ubuntu:** Το APK μπορεί να ληφθεί ή να αντιγραφεί, αλλά δεν είναι native Linux εφαρμογή.
-- **Kali Linux:** Το APK μπορεί να ληφθεί ή να αντιγραφεί, αλλά δεν είναι native Linux εφαρμογή.
-- **Linux Mint:** Το APK μπορεί να ληφθεί ή να αντιγραφεί, αλλά δεν είναι native Linux εφαρμογή.
-
-[Λήψη ButSystem APK](https://github.com/dedsec1121fk/DedSec/raw/refs/heads/main/APK%27s/ButSystem/ButSystem-v1.0.0-universal.apk)
+[Android and Linux / Android και Linux](Apps/README.md)
 
 </details>
 
