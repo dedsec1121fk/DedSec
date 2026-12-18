@@ -81,32 +81,159 @@ def _safe_read_json(path):
         return {}
 
 
+EL = True
+
+
+def tr(en, el):
+    return el if EL else en
+
+
+def error_dialog(screen, title, detail):
+    screen.erase()
+    centered_addstr(screen, 1, title)
+    centered_addstr(screen, 3, detail.strip().splitlines()[-1] if detail else '')
+    screen.refresh()
+    screen.getch()
+
+
+def _read_notes():
+    try:
+        with open(NOTES_FILE,'rb') as f:
+            raw=f.read(8*1024*1024+1)
+    except FileNotFoundError:
+        raw=b'{}'
+    if len(raw)>8*1024*1024:
+        raise ValueError(tr('Notes exceed 8 MiB','Οι σημειώσεις υπερβαίνουν τα 8 MiB'))
+    data=json.loads(raw)
+    if not isinstance(data,dict) or not isinstance(data.get('_reminders',[]),list):
+        raise ValueError(tr('Invalid note store','Μη έγκυρο αρχείο σημειώσεων'))
+    return data
+
+
+class NoteStore(dict):
+    pass
+
+
 def load_notes():
-    raw = _safe_read_json(NOTES_FILE)
-    if not isinstance(raw, dict):
-        raw = {}
-    norm = {}
-    for k, v in raw.items():
-        if k == '_reminders':
-            norm[k] = v if isinstance(v, list) else []
-            continue
-        if isinstance(v, str):
-            norm[k] = v
-        else:
-            try:
-                norm[k] = json.dumps(v, indent=2, ensure_ascii=False)
-            except Exception:
-                norm[k] = str(v)
-    return norm
+    data=NoteStore(_read_notes())
+    data.original=json.dumps(data,ensure_ascii=False)
+    return data
 
 
 def save_notes(notes):
-    try:
-        with open(NOTES_FILE, 'w') as f:
-            json.dump(notes, f, indent=2, ensure_ascii=False)
-        return True
-    except Exception:
-        return False
+    import fcntl, tempfile
+    raw=json.dumps(notes,ensure_ascii=False,separators=(',',':')).encode()
+    if len(raw)>8*1024*1024:
+        raise ValueError(tr('Notes exceed 8 MiB','Οι σημειώσεις υπερβαίνουν τα 8 MiB'))
+    parent=os.path.dirname(NOTES_FILE)
+    with open(NOTES_FILE+'.lock','a') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        current=_read_notes()
+        if hasattr(notes,'original') and current!=json.loads(notes.original):
+            raise RuntimeError(tr('Notes changed. Reopen before editing.','Οι σημειώσεις άλλαξαν. Ανοίξτε ξανά.'))
+        fd,tmp=tempfile.mkstemp(dir=parent,prefix='.notes-')
+        try:
+            with os.fdopen(fd,'wb') as out:
+                out.write(raw)
+                out.flush()
+                os.fsync(out.fileno())
+            os.replace(tmp,NOTES_FILE)
+        finally:
+            if os.path.exists(tmp):
+                os.unlink(tmp)
+        if hasattr(notes,'original'):
+            notes.original=raw.decode()
+    return True
+
+
+def organizer(notes,create=False):
+    key='_dedsec_notes_v1'
+    for k,v in notes.items():
+        if k.startswith(key) and isinstance(v,dict) and v.get('organizerV1') is True:
+            return v
+    if not create:
+        return {}
+    while key in notes:
+        key+='_'
+    notes[key]={'organizerV1':True}
+    return notes[key]
+
+
+def move_to_trash(notes,key):
+    root=organizer(notes,True)
+    item={'title':key,'body':notes.pop(key)}
+    options=root.get('options',{}).pop(key,None)
+    if options is not None:
+        item['options']=options
+    root.setdefault('trash',[]).append(item)
+    save_notes(notes)
+
+
+def restore_note(notes,index):
+    root=organizer(notes)
+    item=root['trash'][index]
+    name=item['title']
+    if not isinstance(name,str) or not isinstance(item['body'],str) or name=='_reminders':
+        raise ValueError('Invalid trash entry')
+    n=2
+    while name in notes:
+        name=f"{item['title']} ({n})"
+        n+=1
+    notes[name]=item['body']
+    if 'options' in item:
+        root.setdefault('options',{})[name]=item['options']
+    root['trash'].pop(index)
+    save_notes(notes)
+    return name
+
+
+def trash_menu(screen,notes):
+    items=organizer(notes).get('trash',[])
+    if not items:
+        error_dialog(screen,tr('Trash is empty','Ο κάδος είναι άδειος'),'')
+        return
+    labels=[f"{i+1}. {item['title']}" for i,item in enumerate(items)]
+    choice=curses_select_from_list(screen,tr('Restore note','Επαναφορά σημείωσης'),labels)
+    if choice is not None:
+        restore_note(notes,labels.index(choice))
+
+
+def organize_note(screen,notes,key):
+    info=organizer(notes,True).setdefault('options',{}).setdefault(key,{})
+    actions=[tr('Unpin','Ξεκαρφίτσωμα') if info.get('pin') else tr('Pin','Καρφίτσωμα'),
+             tr('Category','Κατηγορία'),tr('Color','Χρώμα')]
+    selected=curses_select_from_list(screen,key,actions)
+    if selected is None:
+        return
+    if selected==actions[0]:
+        info['pin']=not info.get('pin')
+    elif selected==actions[1]:
+        category=curses_input(screen,selected,info.get('category',''))
+        if category is None:
+            return
+        info['category']=category.strip()
+    else:
+        colors=['Βασικό','Λεβάντα','Ωκεανός','Δάσος'] if EL else ['Default','Lavender','Ocean','Forest']
+        color=curses_select_from_list(screen,selected,colors)
+        if color is None:
+            return
+        info['color']=colors.index(color)
+    save_notes(notes)
+
+
+def editor_key(screen):
+    value=screen.get_wch()
+    if isinstance(value,str):
+        return value if value.isprintable() else ord(value)
+    return value
+
+
+def checklist(line):
+    if line.startswith('[ ] '):
+        return '[x] '+line[4:]
+    if line[:4].lower()=='[x] ':
+        return line[4:]
+    return '[ ] '+line
 
 
 def load_config():
@@ -170,13 +297,24 @@ def curses_editor(stdscr, initial_text):
     h, w = stdscr.getmaxyx()
     lines = initial_text.split('\n') if initial_text else ['']
     cursor_y, cursor_x = 0, 0
+    undo,redo=[],[]
+    def remember(stack):
+        # Limit the history retained by this editor session on low-RAM phones.
+        cost=sys.getsizeof(lines)+sum(map(sys.getsizeof,lines))
+        if cost>2*1024*1024:
+            stack.clear()
+            return
+        stack.append((cost,lines.copy(),cursor_y,cursor_x))
+        while len(stack)>80 or sum(item[0] for item in stack)>2*1024*1024:
+            stack.pop(0)
     while True:
         stdscr.erase()
         title = ' Nano-like editor — Ctrl+X αποθήκευση, Ctrl+C ακύρωση '
         stdscr.attron(curses.A_REVERSE)
         centered_addstr(stdscr, 0, title[:w-1])
         stdscr.attroff(curses.A_REVERSE)
-        max_display = h - 4
+        centered_addstr(stdscr,1,tr("Ctrl+U Undo  Ctrl+R Redo  Ctrl+T Task","Ctrl+U Αναίρεση  Ctrl+R Επανάληψη  Ctrl+T Λίστα")[:max(1,w-2)])
+        max_display = max(1,h - 4)
         start = 0
         if cursor_y >= max_display:
             start = cursor_y - max_display + 1
@@ -186,14 +324,28 @@ def curses_editor(stdscr, initial_text):
                 stdscr.addstr(2 + idx - start, 2, ln[:w-4])
             except Exception:
                 pass
-        status = f"Γρ {cursor_y+1}, Στ {cursor_x+1} — Ctrl+X=αποθ."
+        status = f"Ctrl+T ☑  Ctrl+T ☑  Γρ {cursor_y+1}, Στ {cursor_x+1} — Ctrl+X=αποθ."
         centered_addstr(stdscr, h-2, status[:w-1])
         try:
             stdscr.move(2 + cursor_y - start, 2 + cursor_x)
         except Exception:
             pass
         stdscr.refresh()
-        ch = stdscr.getch()
+        ch = editor_key(stdscr)
+        if ch in (21,18):
+            source,target=(undo,redo) if ch==21 else (redo,undo)
+            if source:
+                remember(target)
+                _,lines,cursor_y,cursor_x=source.pop()
+            continue
+        if isinstance(ch,str) or ch in (20,10,13,127,8,curses.KEY_BACKSPACE,curses.KEY_DC):
+            remember(undo)
+            redo.clear()
+        if ch == 20:
+            line=lines[cursor_y]
+            lines[cursor_y]=checklist(line)
+            cursor_x=max(0,cursor_x+len(lines[cursor_y])-len(line))
+            continue
         if ch == 24:  # Ctrl+X
             curses.curs_set(0)
             return '\n'.join(lines)
@@ -245,8 +397,8 @@ def curses_editor(stdscr, initial_text):
             else:
                 if cursor_y < len(lines)-1:
                     lines[cursor_y] = lines[cursor_y] + lines.pop(cursor_y+1)
-        elif 0 <= ch <= 255:
-            lines[cursor_y] = lines[cursor_y][:cursor_x] + chr(ch) + lines[cursor_y][cursor_x:]
+        elif isinstance(ch,str):
+            lines[cursor_y] = lines[cursor_y][:cursor_x] + ch + lines[cursor_y][cursor_x:]
             cursor_x += 1
         cursor_x = max(0, min(cursor_x, len(lines[cursor_y])))
         if cursor_y < 0:
@@ -269,9 +421,9 @@ def curses_input(stdscr, prompt, default=''):
             stdscr.addstr(h//2, x, disp[:w-2])
         except Exception:
             pass
-        stdscr.move(h//2, x + pos)
+        stdscr.move(h//2, min(w-1,x+pos))
         stdscr.refresh()
-        ch = stdscr.getch()
+        ch = editor_key(stdscr)
         if ch in (10,13):
             curses.curs_set(0)
             return disp
@@ -286,8 +438,8 @@ def curses_input(stdscr, prompt, default=''):
             pos = max(0, pos-1)
         elif ch == curses.KEY_RIGHT:
             pos = min(len(inp), pos+1)
-        elif 0 <= ch <= 255:
-            inp.insert(pos, chr(ch))
+        elif isinstance(ch,str):
+            inp.insert(pos, ch)
             pos += 1
 
 
@@ -339,7 +491,8 @@ def curses_search(stdscr, notes):
         query = ''
         matches = []
         selected = 0
-        keys = [k for k in notes.keys() if k != '_reminders']
+        keys = [k for k,v in notes.items() if isinstance(v,str) and k!='_reminders']
+        options=organizer(notes).get('options',{})
         while True:
             stdscr.erase()
             centered_addstr(stdscr, 1, ' Αναζήτηση Σημειώσεων (πληκτρολογήστε για φιλτράρισμα) — Enter επιλογή, ESC πίσω ')
@@ -348,20 +501,25 @@ def curses_search(stdscr, notes):
             for k in keys:
                 s = score_query(query, k) if query else 0
                 s2 = score_query(query, notes.get(k, '')) if query else 0
-                score = max(s, s2)
+                category=options.get(k,{}).get('category','')
+                score = max(s,s2,score_query(query,category) if query and category else 0)
                 scored.append((score, k))
-            scored.sort(reverse=True)
-            matches = [k for sc,k in scored if sc>0 or not query][:min(20, len(scored))]
+            scored.sort(key=lambda pair:(not options.get(pair[1],{}).get('pin'),-pair[0],pair[1].casefold()))
+            matches = [k for sc,k in scored if sc>0 or not query]
             start_y = 5
-            for idx, key in enumerate(matches):
-                marker = '>' if idx == selected else ' '
-                line = f"{marker} {key}"
+            selected=max(0,min(selected,len(matches)-1))
+            rows=max(1,h-start_y-1)
+            offset=selected//rows*rows
+            for idx, key in enumerate(matches[offset:offset+rows]):
+                marker = '>' if idx+offset == selected else ' '
+                info=options.get(key,{})
+                line = f"{marker} {'★ ' if info.get('pin') else ''}{key}  {info.get('category','')}" 
                 try:
                     stdscr.addstr(start_y+idx, max(2, (w - 60)//2), line[:60])
                 except Exception:
                     pass
             stdscr.refresh()
-            ch = stdscr.getch()
+            ch = editor_key(stdscr)
             if ch in (27,):
                 curses.curs_set(0)
                 return None
@@ -377,8 +535,8 @@ def curses_search(stdscr, notes):
             elif ch in (curses.KEY_BACKSPACE, 127, 8):
                 query = query[:-1]
                 selected = 0
-            elif 0 <= ch <= 255:
-                query += chr(ch)
+            elif isinstance(ch,str):
+                query += ch
                 selected = 0
     except Exception as e:
         log_exception(e)
@@ -454,7 +612,7 @@ def action_for_note(stdscr, key, notes):
                     stdscr.addstr(3+i, 2, line[:w-4])
                 except Exception:
                     pass
-            centered_addstr(stdscr, h-4, 'V: Προβολή  E: Επεξεργασία  D: Διαγραφή  B: Πίσω')
+            centered_addstr(stdscr, h-4, 'V: Προβολή  E: Επεξεργασία  O: Οργάνωση  D: Κάδος  B: Πίσω')
             stdscr.refresh()
             ch = stdscr.getch()
             if ch in (ord('v'), ord('V')):
@@ -465,11 +623,12 @@ def action_for_note(stdscr, key, notes):
                 if new is not None:
                     notes[key] = new
                     save_notes(notes)
+            elif ch in (ord('o'), ord('O')):
+                organize_note(stdscr,notes,key)
             elif ch in (ord('d'), ord('D')):
                 confirmed = confirm_dialog(stdscr, f'Διαγραφή σημείωσης "{key}"?')
                 if confirmed:
-                    notes.pop(key, None)
-                    save_notes(notes)
+                    move_to_trash(notes,key)
                     return
             elif ch in (ord('b'), ord('B'), 27):
                 return
@@ -485,6 +644,8 @@ def add_note_curses(stdscr):
         if name is None or not name.strip():
             return
         name = name.strip()
+        if name=='_reminders' or (name in notes and not isinstance(notes[name],str)):
+            raise ValueError(tr('Reserved name','Δεσμευμένο όνομα'))
         if name in notes:
             overwrite = curses_input(stdscr, 'Αντικατάσταση υπάρχουσας; (y/N):', 'N')
             if not overwrite or overwrite.lower() not in ('y', 'ν'):
@@ -708,12 +869,14 @@ def run_pending_reminders():
             dt = datetime.fromisoformat(r['datetime'])
         except Exception:
             continue
-        if dt <= now:
+        if dt <= (datetime.now(dt.tzinfo) if dt.tzinfo else now):
             if ensure_termux_api():
                 try:
                     subprocess.check_call(['termux-notification', '--title', r['title'], '--content', r.get('text','')])
                 except Exception:
-                    pass
+                    continue
+            else:
+                continue
             reminders.remove(r)
             changed = True
     if changed:
@@ -731,7 +894,7 @@ def main_menu(stdscr):
         pass
     while True:
         notes = load_notes()
-        options = ['Προσθήκη Σημείωσης','Αναζήτηση Σημείωσης','Ημερολόγιο / Υπενθυμίσεις','Ρυθμίσεις (χώρα/ζώνη ώρας)','Έξοδος']
+        options = ['Προσθήκη Σημείωσης','Αναζήτηση Σημείωσης','Κάδος','Ημερολόγιο / Υπενθυμίσεις','Ρυθμίσεις (χώρα/ζώνη ώρας)','Έξοδος']
         idx = 0
         try:
             while True:
@@ -759,6 +922,9 @@ def main_menu(stdscr):
                         key = curses_search(stdscr, notes)
                         if key:
                             action_for_note(stdscr, key, notes)
+                        break
+                    elif choice == 'Κάδος':
+                        trash_menu(stdscr,notes)
                         break
                     elif choice == 'Ημερολόγιο / Υπενθυμίσεις':
                         curses_reminders_menu(stdscr)
@@ -803,6 +969,8 @@ def add_note_interactive():
     if not name:
         print('Ακυρώθηκε: κενό όνομα')
         return
+    if name=='_reminders' or (name in notes and not isinstance(notes[name],str)):
+        raise ValueError(tr('Reserved name','Δεσμευμένο όνομα'))
     if name in notes:
         if input('Αντικατάσταση υπάρχουσας; (ν/Ο): ').lower() not in ('y', 'ν'):
             print('Ακυρώθηκε')

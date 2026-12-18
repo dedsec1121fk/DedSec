@@ -67,9 +67,8 @@ def get_app_label(apk_path, package):
     Uses aapt (must be available in the shell PATH, e.g., via Android SDK tools)
     to extract the friendly label from the APK.
     """
-    cmd = f"aapt dump badging \"{apk_path}\""
     try:
-        result = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+        result = subprocess.run(["aapt","dump","badging",apk_path],capture_output=True,text=True,timeout=12,errors="replace")
         match = re.search(r"application: label='([^']+)'", result.stdout)
         if match:
             return match.group(1)
@@ -312,7 +311,69 @@ def analyze_app_permissions_option(apk_path, package_name, app_label):
     inspector = SimpleAppPermInspector()
     inspector.analyze_app_permissions(apk_path, app_label)
 
+def app_choices(filtered_map,refresh=False):
+    """Reuse only labels for unchanged APK paths, sizes, timestamps and locale."""
+    cache=Path.home()/'.cache'/'dedsec-app-launcher'/'labels.json'
+    try:
+        prior=json.loads(cache.read_text(encoding='utf-8')) if not refresh and cache.stat().st_size<=4*1024**2 else {}
+        if not isinstance(prior,dict):
+            prior={}
+    except (OSError,ValueError):
+        prior={}
+    current={}
+    labels={}
+    pending={}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
+        for pkg,apk in filtered_map.items():
+            stamp=None
+            try:
+                st=os.stat(apk)
+                stamp=[str(apk),st.st_size,st.st_mtime_ns,os.getenv('LANG','')]
+            except OSError:
+                pass
+            hit=prior.get(pkg)
+            if (stamp and isinstance(hit,dict) and hit.get('stamp')==stamp
+                    and isinstance(hit.get('label'),str) and hit['label']):
+                labels[pkg]=hit['label']
+                current[pkg]=hit
+            else:
+                pending[executor.submit(get_app_label,apk,pkg)]=(pkg,stamp)
+        for future in concurrent.futures.as_completed(pending):
+            pkg,stamp=pending[future]
+            try:
+                label=future.result() or pkg
+            except Exception:
+                label=pkg
+            labels[pkg]=label
+            if stamp and label!=pkg:
+                current[pkg]={'stamp':stamp,'label':label}
+    if current!=prior or refresh:
+        tmp=None
+        try:
+            cache.parent.mkdir(parents=True,exist_ok=True,mode=0o700)
+            with tempfile.NamedTemporaryFile('w',dir=cache.parent,delete=False,encoding='utf-8') as out:
+                tmp=out.name
+                json.dump(current,out,ensure_ascii=False)
+            os.replace(tmp,cache)
+        except OSError:
+            pass
+        finally:
+            if tmp and os.path.exists(tmp):
+                try:
+                    os.unlink(tmp)
+                except OSError:
+                    pass
+    choices={}
+    for pkg,label in sorted(labels.items(),key=lambda item:(item[1].casefold(),item[0])):
+        clean=''.join(c if c.isprintable() else ' ' for c in label).strip()
+        choices[f"{clean or pkg}  [{pkg}]"]=pkg
+    return choices
+
+
 def main():
+    if "--help" in sys.argv[1:]:
+        print("--refresh  Refresh cached app labels")
+        return
     package_map = get_installed_apps()
     if not package_map:
         print("No apps found. Please check your permissions or environment.")
@@ -328,31 +389,14 @@ def main():
         print("No launchable apps found in installed apps.")
         return
 
-    # Use ThreadPoolExecutor to parallelize the extraction of app labels
-    apps = []
-    with concurrent.futures.ThreadPoolExecutor() as executor:
-        future_to_pkg = {
-            executor.submit(get_app_label, apk_path, pkg): pkg
-            for pkg, apk_path in filtered_map.items()
-        }
-        for future in concurrent.futures.as_completed(future_to_pkg):
-            pkg = future_to_pkg[future]
-            try:
-                label = future.result()
-            except Exception as exc:
-                print(f"Error retrieving label for {pkg}: {exc}")
-                label = pkg
-            apps.append((label, pkg))
-    
-    apps.sort(key=lambda x: x[0].lower())
-    
-    app_labels = [label for label, _ in apps]
+    choices=app_choices(filtered_map,refresh="--refresh" in sys.argv[1:])
+    app_labels=list(choices)
     selected_label = select_option(app_labels, "Select a launchable app to manage:")
     if not selected_label:
         print("No selection made.")
         return
 
-    selected_package = next((pkg for label, pkg in apps if label == selected_label), None)
+    selected_package = choices.get(selected_label)
     if not selected_package:
         print("Selected app not found.")
         return
