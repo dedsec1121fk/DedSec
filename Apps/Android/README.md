@@ -10,26 +10,94 @@
 
 The downloads below are hosted by the public DedSec repository and do not depend on Android-Apps repository visibility. These are TEST releases; complete original-script parity and operation on every physical device are not certified.
 
-[Release](https://github.com/dedsec1121fk/DedSec/releases/tag/apps-v3.3.69-test-46317401079-46313097605) · [SHA-256](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/SHA256SUMS.txt)
+[Release](https://github.com/dedsec1121fk/DedSec/releases/tag/apps-v3.3.132-test-51000835731) · [SHA-256](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/SHA256SUMS.txt)
 
 ### Android Apps
 
-The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST releases.
+Launcher 3.3.132 and four standalone apps are updated. The nine other standalone builds retain their previous signatures. [Optional F-Droid APKs](https://github.com/dedsec1121fk/DedSec/tree/main/Apps/F-Droid) include Fennec, Thunderbird, HeliBoard, Unstoppable Wallet and five Termux packages. Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem and File Explorer appear outside the default folders. Uninstall on a gray icon removes the shortcut after confirmation. Restore it in launcher settings. If a standalone TEST build has a different signature, back up your data before changing versions.
 
 <details>
 <summary>DedSec Launcher</summary>
 
-**What It Helps With:** Replace the Android home screen and open integrated DedSec tools in one environment.
+**What It Helps With** — Customize your home screen, organize apps and download only the optional apps you choose.
 
-**Description:** Home-screen and app-drawer customization, widgets, themes, system information and built-in apps including Offline Survival. Signed ARM64 TEST build.
+**Description** — ARM64 launcher for Android 8+. Tap a gray app icon to install from the repository or F-Droid. Confirm the repository download, then approve installation in Android. Installed apps open normally. Only the F-Droid store installer is bundled.
 
-**Platform Support:** Android — APK
+**Platform Support** — Android — APK
 
-**Version:** 3.3.69 — ARM64 TEST
+**Version** — 3.3.132 — ARM64 TEST
 
-**Download:** [DedSec-Launcher-3.3.69-ARM64-test.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DedSec-Launcher-3.3.69-ARM64-test.apk)
+**Download** — [DedSec-Launcher-3.3.132-ARM64-test.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DedSec-Launcher-3.3.132-ARM64-test.apk)
 
-**SHA-256:** `5e7d13dcbbfbcf66ea390be7c819f64c9989e4063939d9732c866b6d8670c64d`
+**SHA-256** — `db42a7af342610704e280aedab5a18adebffbf586c0ad2bd84dfe0f4b2186ea6`
+
+</details>
+
+<details>
+<summary>File Explorer</summary>
+
+**What It Helps With** — Find, copy, move and organize files on Android.
+
+**Description** — Browse storage, manage files and open APKs with Android’s installer. In Properties, choose SHA-256 to copy a checksum or compare it with the one published here. You can cancel the check at any time.
+
+**Platform Support** — Android — APK
+
+**Version** — 1.25 TEST
+
+**Download** — [File-Explorer-1.25.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/File-Explorer-1.25.apk)
+
+**SHA-256** — `0ace7f304f1d78d4dd98eb9e1725a7dc59f3a707cac3aebe472516d9e48bd4e0`
+
+</details>
+
+<details>
+<summary>Android Savior</summary>
+
+**What It Helps With** — Verify a backup before moving your files to another device.
+
+**Description** — Back up selected files and folders, verify SHA-256 checksums and follow restore progress. Extraction uses a separate folder. APK installation remains manual. Ordinary backup ZIPs are unencrypted.
+
+**Platform Support** — Android — APK
+
+**Version** — 0.5 TEST
+
+**Download** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/Android-Savior-0.5.apk)
+
+**SHA-256** — `2394786e27dda749d444701132442a60247c274f10582f1508fecec54ba19371`
+
+</details>
+
+<details>
+<summary>DedSec Scripts Reader</summary>
+
+**What It Helps With** — Keep reference material readable on a small screen.
+
+**Description** — Read the included reference pages offline. Pinch to zoom or use the system font size. The reader blocks network requests.
+
+**Platform Support** — Android — APK
+
+**Version** — 1.3 TEST
+
+**Download** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DedSec-Scripts-Reader-1.3.apk)
+
+**SHA-256** — `51f066060d55ab875ea54c8b10d1a3b82239b2e02f9d555eba94817363a96b79`
+
+</details>
+
+<details>
+<summary>Anti-Virus</summary>
+
+**What It Helps With** — See what was reviewed, skipped or flagged during a scan.
+
+**Description** — Review visible app permissions and selected files locally. The progress indicator shows which file is being checked. Findings are indicators for review and cannot confirm that a device is malware-free.
+
+**Platform Support** — Android — APK
+
+**Version** — 0.2 TEST
+
+**Download** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/Anti-Virus-0.2.apk)
+
+**SHA-256** — `f536c2f89c2409adce114050b62fa375546b56e29be57a6a012f687ab16081a1`
 
 </details>
 
@@ -44,7 +112,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Version:** Earlier standalone TEST release
 
-**Download:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/ButSystem.apk)
+**Download:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/ButSystem.apk)
 
 **SHA-256:** `f2d812f95ddfda646870bde85da53058839413afe43c23952e9fc127fbf7bb84`
 
@@ -61,7 +129,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Version:** Earlier standalone TEST release
 
-**Download:** [Connections.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/Connections.apk)
+**Download:** [Connections.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/Connections.apk)
 
 **SHA-256:** `5bfd5fb3ba931ccf4a8c24ade187cf3d2062e13520079a47a552bd03bf1f247f`
 
@@ -78,7 +146,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Version:** Earlier standalone TEST release
 
-**Download:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DeadMansSwitch.apk)
+**Download:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DeadMansSwitch.apk)
 
 **SHA-256:** `ac7f80d0d4bfb757b8e0e4daab1ddad416749977919ae8f80a184a414a5abf3f`
 
@@ -95,7 +163,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Version:** Earlier standalone TEST release
 
-**Download:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DedSecsServer.apk)
+**Download:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DedSecsServer.apk)
 
 **SHA-256:** `2bb35a02c60f5569a3d2afc444394e283543e26441c9e4ecc42088e35577bb86`
 
@@ -112,7 +180,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Version:** Earlier standalone TEST release
 
-**Download:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DevicesFinder.apk)
+**Download:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DevicesFinder.apk)
 
 **SHA-256:** `cc1cb9136729bda68271593ac2897059eb7d6ce8f8e1381661281c31b6f571ea`
 
@@ -129,7 +197,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Version:** Earlier standalone TEST release
 
-**Download:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DigitalFootprintFinder.apk)
+**Download:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DigitalFootprintFinder.apk)
 
 **SHA-256:** `21f94d7ec37640ca4a445a7b2747b953f96858987beb5807374e838b9355baf8`
 
@@ -146,7 +214,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Version:** Earlier standalone TEST release
 
-**Download:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/SimpleWebsitesCreator.apk)
+**Download:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/SimpleWebsitesCreator.apk)
 
 **SHA-256:** `bcd947fefca900032a3d85cd90c5faac819ba2378aac6404bc2e292bd0a804bd`
 
@@ -163,7 +231,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Version:** Earlier standalone TEST release
 
-**Download:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DedSecsNetwork-debug.apk)
+**Download:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DedSecsNetwork-debug.apk)
 
 **SHA-256:** `45e0c296cbf0877fe8b80180d42a50b29db57f7e342ef9507756391c2fb1676d`
 
@@ -180,7 +248,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Version:** Earlier standalone TEST release
 
-**Download:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/PhoneSpecs-debug.apk)
+**Download:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/PhoneSpecs-debug.apk)
 
 **SHA-256:** `fd555ec3caa99f8cc7633b214867f82b528952e32218f9167e487c943fa38999`
 
@@ -205,26 +273,94 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 Οι παρακάτω λήψεις φιλοξενούνται στο δημόσιο αποθετήριο DedSec και λειτουργούν ανεξάρτητα από την ορατότητα του Android-Apps. Πρόκειται για δοκιμαστικές εκδόσεις· δεν πιστοποιείται πλήρης ισοδυναμία με τα αρχικά scripts ή λειτουργία σε κάθε πραγματική συσκευή.
 
-[Εκδόσεις](https://github.com/dedsec1121fk/DedSec/releases/tag/apps-v3.3.69-test-46317401079-46313097605) · [SHA-256](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/SHA256SUMS.txt)
+[Εκδόσεις](https://github.com/dedsec1121fk/DedSec/releases/tag/apps-v3.3.132-test-51000835731) · [SHA-256](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/SHA256SUMS.txt)
 
 ### Εφαρμογές Android
 
-Ο νέος Launcher 3.3.69 είναι ARM64. Τα εννέα αυτόνομα APK προέρχονται από προηγούμενες δοκιμαστικές εκδόσεις.
+Ενημερώθηκαν ο Launcher 3.3.132 και τέσσερις αυτόνομες εφαρμογές. Οι υπόλοιπες εννέα διατηρούν τις προηγούμενες υπογραφές τους. Τα [προαιρετικά APK του F-Droid](https://github.com/dedsec1121fk/DedSec/tree/main/Apps/F-Droid) περιλαμβάνουν Fennec, Thunderbird, HeliBoard, Unstoppable Wallet και πέντε πακέτα Termux. Τα Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem και File Explorer εμφανίζονται έξω από τους προεπιλεγμένους φακέλους. Η απεγκατάσταση από γκρι εικονίδιο αφαιρεί τη συντόμευση μετά από επιβεβαίωση. Επαναφορά από τις ρυθμίσεις του launcher. Αν μια αυτόνομη δοκιμαστική εφαρμογή έχει διαφορετική υπογραφή, κράτησε αντίγραφο των δεδομένων σου πριν αλλάξεις έκδοση.
 
 <details>
 <summary>DedSec Launcher</summary>
 
-**Τι Βοηθά Να Λύσετε:** Αντικατάσταση της αρχικής οθόνης Android και πρόσβαση στα ενσωματωμένα εργαλεία DedSec από ένα περιβάλλον.
+**Τι Βοηθά Να Λύσετε** — Προσάρμοσε την αρχική οθόνη, οργάνωσε τις εφαρμογές και κατέβασε μόνο όσες επιλέγεις.
 
-**Περιγραφή:** Παραμετροποίηση αρχικής οθόνης και λίστας εφαρμογών, widgets, θέματα, πληροφορίες συστήματος και ενσωματωμένες εφαρμογές, όπως το Offline Survival. Υπογεγραμμένη δοκιμαστική έκδοση ARM64.
+**Περιγραφή** — Launcher ARM64 για Android 8+. Πάτησε ένα γκρι εικονίδιο για εγκατάσταση από το αποθετήριο ή το F-Droid. Επιβεβαίωσε τη λήψη από το αποθετήριο και μετά την εγκατάσταση στο Android. Οι εγκατεστημένες εφαρμογές ανοίγουν κανονικά. Μόνο το κατάστημα F-Droid διαθέτει ενσωματωμένο πακέτο εγκατάστασης.
 
-**Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
+**Υποστήριξη Πλατφόρμας** — Android — APK
 
-**Έκδοση:** 3.3.69 — ARM64 TEST
+**Έκδοση** — 3.3.132 — ARM64 TEST
 
-**Λήψη:** [DedSec-Launcher-3.3.69-ARM64-test.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DedSec-Launcher-3.3.69-ARM64-test.apk)
+**Λήψη** — [DedSec-Launcher-3.3.132-ARM64-test.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DedSec-Launcher-3.3.132-ARM64-test.apk)
 
-**SHA-256:** `5e7d13dcbbfbcf66ea390be7c819f64c9989e4063939d9732c866b6d8670c64d`
+**SHA-256** — `db42a7af342610704e280aedab5a18adebffbf586c0ad2bd84dfe0f4b2186ea6`
+
+</details>
+
+<details>
+<summary>Εξερεύνηση αρχείων</summary>
+
+**Τι Βοηθά Να Λύσετε** — Βρες, αντέγραψε, μετακίνησε και οργάνωσε αρχεία στο Android.
+
+**Περιγραφή** — Διαχειρίσου αρχεία και άνοιξε APK με το πρόγραμμα εγκατάστασης του Android. Στις Ιδιότητες επίλεξε SHA-256 για αντιγραφή ή σύγκριση με την τιμή που δημοσιεύεται εδώ. Μπορείς να ακυρώσεις τον έλεγχο ανά πάσα στιγμή.
+
+**Υποστήριξη Πλατφόρμας** — Android — APK
+
+**Έκδοση** — 1.25 TEST
+
+**Λήψη** — [File-Explorer-1.25.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/File-Explorer-1.25.apk)
+
+**SHA-256** — `0ace7f304f1d78d4dd98eb9e1725a7dc59f3a707cac3aebe472516d9e48bd4e0`
+
+</details>
+
+<details>
+<summary>Android Savior</summary>
+
+**Τι Βοηθά Να Λύσετε** — Έλεγξε το αντίγραφο ασφαλείας πριν μεταφέρεις τα αρχεία σε άλλη συσκευή.
+
+**Περιγραφή** — Κράτησε αντίγραφα επιλεγμένων αρχείων και φακέλων, έλεγξε τα αθροίσματα SHA-256 και παρακολούθησε την επαναφορά σε ξεχωριστό φάκελο. Η εγκατάσταση APK γίνεται χειροκίνητα. Τα απλά ZIP δεν είναι κρυπτογραφημένα.
+
+**Υποστήριξη Πλατφόρμας** — Android — APK
+
+**Έκδοση** — 0.5 TEST
+
+**Λήψη** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/Android-Savior-0.5.apk)
+
+**SHA-256** — `2394786e27dda749d444701132442a60247c274f10582f1508fecec54ba19371`
+
+</details>
+
+<details>
+<summary>Αναγνώστης script DedSec</summary>
+
+**Τι Βοηθά Να Λύσετε** — Διάβασε το υλικό αναφοράς άνετα σε μικρή οθόνη.
+
+**Περιγραφή** — Διάβασε τις ενσωματωμένες σελίδες χωρίς σύνδεση. Μεγέθυνε το κείμενο με δύο δάχτυλα ή άλλαξε το μέγεθος γραμματοσειράς του συστήματος. Ο αναγνώστης αποκλείει τα αιτήματα δικτύου.
+
+**Υποστήριξη Πλατφόρμας** — Android — APK
+
+**Έκδοση** — 1.3 TEST
+
+**Λήψη** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DedSec-Scripts-Reader-1.3.apk)
+
+**SHA-256** — `51f066060d55ab875ea54c8b10d1a3b82239b2e02f9d555eba94817363a96b79`
+
+</details>
+
+<details>
+<summary>Anti-Virus</summary>
+
+**Τι Βοηθά Να Λύσετε** — Δες τι ελέγχθηκε, τι παραλείφθηκε και ποια στοιχεία χρειάζονται προσοχή.
+
+**Περιγραφή** — Έλεγξε τοπικά δικαιώματα ορατών εφαρμογών και επιλεγμένα αρχεία. Η πρόοδος δείχνει ποιο αρχείο ελέγχεται. Τα ευρήματα αποτελούν ενδείξεις προς αξιολόγηση και δεν εγγυώνται απουσία κακόβουλου λογισμικού.
+
+**Υποστήριξη Πλατφόρμας** — Android — APK
+
+**Έκδοση** — 0.2 TEST
+
+**Λήψη** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/Anti-Virus-0.2.apk)
+
+**SHA-256** — `f536c2f89c2409adce114050b62fa375546b56e29be57a6a012f687ab16081a1`
 
 </details>
 
@@ -239,7 +375,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
 
-**Λήψη:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/ButSystem.apk)
+**Λήψη:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/ButSystem.apk)
 
 **SHA-256:** `f2d812f95ddfda646870bde85da53058839413afe43c23952e9fc127fbf7bb84`
 
@@ -256,7 +392,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
 
-**Λήψη:** [Connections.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/Connections.apk)
+**Λήψη:** [Connections.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/Connections.apk)
 
 **SHA-256:** `5bfd5fb3ba931ccf4a8c24ade187cf3d2062e13520079a47a552bd03bf1f247f`
 
@@ -273,7 +409,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DeadMansSwitch.apk)
+**Λήψη:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DeadMansSwitch.apk)
 
 **SHA-256:** `ac7f80d0d4bfb757b8e0e4daab1ddad416749977919ae8f80a184a414a5abf3f`
 
@@ -290,7 +426,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DedSecsServer.apk)
+**Λήψη:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DedSecsServer.apk)
 
 **SHA-256:** `2bb35a02c60f5569a3d2afc444394e283543e26441c9e4ecc42088e35577bb86`
 
@@ -307,7 +443,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DevicesFinder.apk)
+**Λήψη:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DevicesFinder.apk)
 
 **SHA-256:** `cc1cb9136729bda68271593ac2897059eb7d6ce8f8e1381661281c31b6f571ea`
 
@@ -324,7 +460,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DigitalFootprintFinder.apk)
+**Λήψη:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DigitalFootprintFinder.apk)
 
 **SHA-256:** `21f94d7ec37640ca4a445a7b2747b953f96858987beb5807374e838b9355baf8`
 
@@ -341,7 +477,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
 
-**Λήψη:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/SimpleWebsitesCreator.apk)
+**Λήψη:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/SimpleWebsitesCreator.apk)
 
 **SHA-256:** `bcd947fefca900032a3d85cd90c5faac819ba2378aac6404bc2e292bd0a804bd`
 
@@ -358,7 +494,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/DedSecsNetwork-debug.apk)
+**Λήψη:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/DedSecsNetwork-debug.apk)
 
 **SHA-256:** `45e0c296cbf0877fe8b80180d42a50b29db57f7e342ef9507756391c2fb1676d`
 
@@ -375,7 +511,7 @@ The new Launcher 3.3.69 is ARM64. The nine individual APKs are earlier TEST rele
 
 **Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
 
-**Λήψη:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605/PhoneSpecs-debug.apk)
+**Λήψη:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec/releases/download/apps-v3.3.132-test-51000835731/PhoneSpecs-debug.apk)
 
 **SHA-256:** `fd555ec3caa99f8cc7633b214867f82b528952e32218f9167e487c943fa38999`
 
