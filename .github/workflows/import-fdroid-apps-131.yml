@@ -1,0 +1,87 @@
+name: Import verified F-Droid installers
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-fdroid-apps-131.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'dedsec1121fk/DedSec' && github.event.before == 'ebb0214facb87277302d0f3e3c34e8288a58239f'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: Apps/F-Droid
+          fetch-depth: 1
+      - name: Check signed release and install the nine exact files
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir=Apps/F-Droid
+          git lfs install --local
+          test -d "$dir"
+          test ! -L Apps && test ! -L "$dir"
+          test ! -e "$dir/.gitattributes"
+          test ! -e "$dir/SHA256SUMS.txt"
+          test ! -e "$dir/FDroid.apk"
+          cat > "$dir/SHA256SUMS.txt" <<'SUMS'
+          741ddd6ecf8487d9517b53dddbe7a86ceee6500f1ccf2234203ec68b00f4f9c3  Fennec.apk
+          69b2b2fb349934371b1ed2d3569541cc0bda987f8aaf5eb5f5b157961f76de86  HeliBoard.apk
+          d1c5e82481cfb1b3506c64da61c8788a94d2549ab6af5e007b8409322743d866  Thunderbird.apk
+          5f156c95f68d2d476d593011546bb9a7e0e20569bf6df59ea3abcc25999cd925  UnstoppableWallet.apk
+          e6265a57eb5ca363808488e3b01955958bed93bc0c8a0d281849b363b11027ec  Termux.apk
+          db1c0f87fa09453566ed3298a505a6dbac4817b0606351a68964ab921c03baf4  TermuxAPI.apk
+          380f0dbb35d3142931b8918b976bac05ff59a717e8b396b9c82f72b894b8e220  TermuxFloat.apk
+          799a53f096c28e2aafae918f5ab91de500526bc5461030dbceea4e89bf56b68f  TermuxStyling.apk
+          45fb3f56a7248cb8e14b24b478357e340c63d6cfabb87ff5be94b667ad1688d6  TermuxWidget.apk
+          SUMS
+          curl -fsSL --retry 3 --max-time 300 -o "$RUNNER_TEMP/launcher.apk" https://github.com/dedsec1121fk/Android-Apps/releases/download/dedsec-launcher-v3.3.130-test-50872224084/DedSec-Launcher-3.3.130-ARM64-test.apk
+          echo "26aa078cc15c8a63c9bd0c4a29718bcb799eaa1453bf79af61df06da3c9fbcfc  $RUNNER_TEMP/launcher.apk" | sha256sum -c -
+          python3 - <<'PY'
+          from pathlib import Path
+          import os,json,zipfile,shutil
+          root=Path('Apps/F-Droid')
+          names={l.split()[1] for l in (root/'SHA256SUMS.txt').read_text().splitlines()}
+          with zipfile.ZipFile(Path(os.environ["RUNNER_TEMP"])/'launcher.apk') as z:
+              apps=json.loads(z.read('assets/companions/manifest.json'))["apps"]
+              assert len(names)==9 and names=={key+".apk" for key in apps if key!="FDroid"}
+              for name in sorted(names):
+                  dest=root/name
+                  info=apps[dest.stem]
+                  assert info["package"]!="org.fdroid.fdroid"
+                  with z.open("assets/companions/"+name) as src,dest.open('xb') as out:
+                      shutil.copyfileobj(src,out)
+                  assert dest.stat().st_size==info['size']
+                  print(name,info['package'],info['versionName'])
+          PY
+          (cd "$dir" && sha256sum -c SHA256SUMS.txt)
+          signer="$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -1)"
+          for apk in "$dir"/*.apk; do "$signer" verify "$apk" > /dev/null; echo "Signature OK $apk"; done
+          echo '*.apk filter=lfs diff=lfs merge=lfs -text' > "$dir/.gitattributes"
+          git add -f -- "$dir/.gitattributes" "$dir/SHA256SUMS.txt"
+          while read -r hash file; do
+            git add -f -- "$dir/$file"
+            git show ":$dir/$file" | grep -Fx "oid sha256:$hash"
+          done < "$dir/SHA256SUMS.txt"
+          test "$(git diff --cached --name-only | wc -l)" -eq 11
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add nine original signed APKs under Apps/F-Droid [skip ci]"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          git push origin HEAD:refs/heads/main
+          git rev-parse HEAD
+      - name: Fetch from destination into empty LFS storage and check every byte
+        shell: bash
+        run: |
+          set -euo pipefail
+          store="$RUNNER_TEMP/independent-lfs"
+          git -c lfs.storage="$store" lfs fetch --include="Apps/F-Droid/*.apk" origin HEAD
+          while read -r hash file; do
+            object="$store/objects/${hash:0:2}/${hash:2:2}/$hash"
+            echo "$hash  $object" | sha256sum -c -
+            cmp "$object" "Apps/F-Droid/$file"
+            echo "Verified from destination: $file"
+          done < Apps/F-Droid/SHA256SUMS.txt
+          test ! -e Apps/F-Droid/FDroid.apk
