@@ -39,8 +39,29 @@ def publish():
     tag=cfg['tag']
     rows=cfg['assets']; scripts=cfg['scripts']
     def api(path):return json.loads(call('gh','api','repos/'+repo+'/'+path))
+    title='DedSec Apps '+cfg['launcherVersion']+' · ARM64 TEST'
     def release():
-        return next((r for r in api('releases?per_page=100') if r['tag_name']==tag),None)
+        candidates=[r for r in api('releases?per_page=100') if r['tag_name']==tag or
+                    (r['draft'] and r['name']==title and r['target_commitish']==cfg.get('draftCommit'))]
+        require(len(candidates)<=1,'Ambiguous release')
+        return candidates[0] if candidates else None
+    def change(method,path,**data):
+        response=subprocess.check_output(['gh','api','--method',method,'repos/'+repo+'/'+path,'--input','-'],
+            input=json.dumps(data).encode('utf-8'))
+        return json.loads(response)
+    def upload(rid,path):
+        import http.client
+        connection=http.client.HTTPSConnection('uploads.github.com',timeout=480)
+        try:
+            headers={'User-Agent':'DedSec-Release','Content-Type':'application/octet-stream',
+                     'Content-Length':str(path.stat().st_size),'Authorization':'Bearer '+os.environ['GH_TOKEN']}
+            with path.open('rb') as body:
+                connection.request('POST',f'/repos/{repo}/releases/{rid}/assets?name={path.name}',body,headers)
+                response=connection.getresponse()
+                require(response.status==201,f'Upload failed {path.name} HTTP {response.status}')
+                return json.loads(response.read())
+        finally:
+            connection.close()
     def assets(rid):return {a['name']:a for a in api(f'releases/{rid}/assets?per_page=100')}
     def valid(item,row):
         return item and item['state']=='uploaded' and item['size']==row['bytes'] and item.get('digest')=='sha256:'+row['sha256']
@@ -67,23 +88,31 @@ def publish():
         expected=rows+scripts+[dict(filename=checksum.name,bytes=checksum.stat().st_size,sha256=sha(checksum))]
         rel=release()
         if not rel:
-            run('gh','release','create',tag,'--repo',repo,'--draft','--prerelease','--latest=false','--target',os.environ['GITHUB_SHA'],
-                '--title','DedSec Apps '+cfg['launcherVersion']+' · ARM64 TEST',
-                '--notes','Android launcher and standalone packages, both Android Savior scripts and the unchanged Linux packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και τα υπάρχοντα πακέτα Linux. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
-            rel=release()
-        require(rel and rel['prerelease'],'Unexpected release')
+            rel=change('POST','releases',tag_name=tag,target_commitish=os.environ['GITHUB_SHA'],
+                       name=title,draft=True,prerelease=True,make_latest='false',
+                       body='Android launcher and standalone packages, both Android Savior scripts and the unchanged Linux packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και τα υπάρχοντα πακέτα Linux. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
         rid=rel['id']
+        print('Release',rid,rel['tag_name'],rel['draft'],rel['prerelease'],rel['target_commitish'],flush=True)
+        require(rel['name']==title,'Unexpected release title')
+        if rel['draft']:
+            require(rel['target_commitish'] in {cfg.get('draftCommit'),os.environ['GITHUB_SHA']} or
+                    (rel['tag_name']==tag and rel['author']['login']=='github-actions[bot]'),'Unexpected draft target')
+        else:
+            require(rel['tag_name']==tag and rel['prerelease'],'Unexpected public release')
         before=assets(rid)
         for row in expected:
             name=row['filename']
             if name in before:require(valid(before[name],row),'Different asset already present '+name)
             else:
                 require(rel['draft'],'Cannot modify published release')
-                run('gh','release','upload',tag,'--repo',repo,paths[name])
+                require(valid(upload(rid,paths[name]),row),'Upload mismatch '+name)
+                print('Confirmed upload',name,flush=True)
         after=assets(rid)
-        require(all(valid(after.get(a['filename']),a) for a in expected),'Incomplete upload')
-        if rel['draft']:run('gh','api','--method','PATCH',f'repos/{repo}/releases/{rid}','-F','draft=false','-F','prerelease=true','-f','make_latest=false','--silent')
-        require(not api(f'releases/{rid}')['draft'],'Release is still private')
+        require(set(after)==set(paths) and all(valid(after.get(a['filename']),a) for a in expected),'Incomplete or unexpected upload')
+        if rel['draft']:
+            change('PATCH',f'releases/{rid}',tag_name=tag,draft=False,prerelease=True,make_latest='false')
+        final=api(f'releases/{rid}')
+        require(not final['draft'] and final['prerelease'] and final['tag_name']==tag,'Unexpected published state')
         for a in expected:
             name=a['filename']
             target=f'https://github.com/{repo}/releases/download/{tag}/{name}'
