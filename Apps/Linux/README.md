@@ -8,7 +8,7 @@
 
 [Ελληνική έκδοση](#greek)
 
-The downloads below are hosted by the public DedSec repository and do not depend on Android-Apps repository visibility. These are TEST releases; complete original-script parity and operation on every physical device are not certified.
+Download these files directly from DedSec-Project. Compatibility varies by device, and some apps support only part of the original script’s functionality.
 
 [Release](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.134-test-51304964933) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SHA256SUMS.txt)
 
@@ -25,7 +25,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [DedSecDesktop-Linux.tar.gz](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecDesktop-Linux.tar.gz)
 
@@ -42,7 +42,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-desktop-runtime_0.2.3_amd64.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-desktop-runtime_0.2.3_amd64.deb)
 
@@ -59,7 +59,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-desktop_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-desktop_0.2.3_all.deb)
 
@@ -76,7 +76,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-network_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-network_0.2.3_all.deb)
 
@@ -93,7 +93,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-butsystem_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-butsystem_0.2.3_all.deb)
 
@@ -110,7 +110,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-connections_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-connections_0.2.3_all.deb)
 
@@ -127,7 +127,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-deadmansswitch_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-deadmansswitch_0.2.3_all.deb)
 
@@ -144,7 +144,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-server_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-server_0.2.3_all.deb)
 
@@ -161,7 +161,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-devices_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-devices_0.2.3_all.deb)
 
@@ -178,7 +178,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-footprint_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-footprint_0.2.3_all.deb)
 
@@ -195,7 +195,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-webcreator_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-webcreator_0.2.3_all.deb)
 
@@ -212,7 +212,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-phonespecs_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-phonespecs_0.2.3_all.deb)
 
@@ -229,7 +229,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-fk_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-fk_0.2.3_all.deb)
 
@@ -246,7 +246,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-transfer_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-transfer_0.2.3_all.deb)
 
@@ -263,7 +263,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Platform Support:** Linux amd64 — matching shared runtime where required
 
-**Version:** 0.2.3 TEST
+**Version:** 0.2.3
 
 **Download:** [dedsec-survival_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-survival_0.2.3_all.deb)
 
@@ -279,7 +279,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 [English version](#english)
 
-Οι παρακάτω λήψεις φιλοξενούνται στο δημόσιο αποθετήριο DedSec και λειτουργούν ανεξάρτητα από την ορατότητα του Android-Apps. Πρόκειται για δοκιμαστικές εκδόσεις· δεν πιστοποιείται πλήρης ισοδυναμία με τα αρχικά scripts ή λειτουργία σε κάθε πραγματική συσκευή.
+Κατέβασε τα αρχεία απευθείας από το DedSec-Project. Η συμβατότητα διαφέρει ανά συσκευή και ορισμένες εφαρμογές υποστηρίζουν μόνο μέρος των λειτουργιών του αρχικού script.
 
 [Εκδόσεις](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.134-test-51304964933) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SHA256SUMS.txt)
 
@@ -296,7 +296,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [DedSecDesktop-Linux.tar.gz](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecDesktop-Linux.tar.gz)
 
@@ -313,7 +313,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-desktop-runtime_0.2.3_amd64.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-desktop-runtime_0.2.3_amd64.deb)
 
@@ -330,7 +330,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-desktop_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-desktop_0.2.3_all.deb)
 
@@ -347,7 +347,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-network_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-network_0.2.3_all.deb)
 
@@ -364,7 +364,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-butsystem_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-butsystem_0.2.3_all.deb)
 
@@ -381,7 +381,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-connections_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-connections_0.2.3_all.deb)
 
@@ -398,7 +398,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-deadmansswitch_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-deadmansswitch_0.2.3_all.deb)
 
@@ -415,7 +415,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-server_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-server_0.2.3_all.deb)
 
@@ -432,7 +432,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-devices_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-devices_0.2.3_all.deb)
 
@@ -449,7 +449,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-footprint_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-footprint_0.2.3_all.deb)
 
@@ -466,7 +466,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-webcreator_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-webcreator_0.2.3_all.deb)
 
@@ -483,7 +483,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-phonespecs_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-phonespecs_0.2.3_all.deb)
 
@@ -500,7 +500,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-fk_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-fk_0.2.3_all.deb)
 
@@ -517,7 +517,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-transfer_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-transfer_0.2.3_all.deb)
 
@@ -534,7 +534,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Υποστήριξη Πλατφόρμας:** Linux amd64 — κοινό runtime όπου απαιτείται
 
-**Έκδοση:** 0.2.3 TEST
+**Έκδοση:** 0.2.3
 
 **Λήψη:** [dedsec-survival_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-survival_0.2.3_all.deb)
 

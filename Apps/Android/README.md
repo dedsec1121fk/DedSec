@@ -8,13 +8,13 @@
 
 [Ελληνική έκδοση](#greek)
 
-The downloads below are hosted by the public DedSec repository and do not depend on Android-Apps repository visibility. These are TEST releases; complete original-script parity and operation on every physical device are not certified.
+Download these files directly from DedSec-Project. Compatibility varies by device, and some apps support only part of the original script’s functionality. The launcher uses a preview signing certificate.
 
 [Release](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.134-test-51304964933) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SHA256SUMS.txt)
 
 ### Android Apps
 
-Launcher 3.3.134 and four standalone apps are updated. The nine other standalone builds retain their previous signatures. [Optional F-Droid APKs](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) include Fennec, Thunderbird, HeliBoard, Unstoppable Wallet and five Termux packages. Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem and File Explorer appear outside the default folders. Uninstall on a gray icon removes the shortcut after confirmation. Restore it in launcher settings. If a standalone TEST build has a different signature, back up your data before changing versions.
+Launcher 3.3.134 and four standalone apps are updated. The nine other standalone builds retain their previous signatures. [Optional F-Droid APKs](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) include Fennec, Thunderbird, HeliBoard, Unstoppable Wallet and five Termux packages. Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem and File Explorer appear outside the default folders. Uninstall on a gray icon removes the shortcut after confirmation. Restore it in launcher settings. If a standalone app has a different signature, back up your data before changing versions.
 
 <details>
 <summary>DedSec Launcher</summary>
@@ -59,7 +59,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support** — Android — APK
 
-**Version** — 0.5 TEST
+**Version** — 0.5
 
 **Download** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Android-Savior-0.5.apk)
 
@@ -76,7 +76,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support** — Android — APK
 
-**Version** — 1.3 TEST
+**Version** — 1.3
 
 **Download** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSec-Scripts-Reader-1.3.apk)
 
@@ -93,7 +93,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support** — Android — APK
 
-**Version** — 0.2 TEST
+**Version** — 0.2
 
 **Download** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Anti-Virus-0.2.apk)
 
@@ -110,7 +110,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support:** Android — APK
 
-**Version:** Earlier standalone TEST release
+**Version:** Earlier standalone release
 
 **Download:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/ButSystem.apk)
 
@@ -127,7 +127,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support:** Android — APK
 
-**Version:** Earlier standalone TEST release
+**Version:** Earlier standalone release
 
 **Download:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Connections.apk)
 
@@ -144,7 +144,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support:** Android — APK
 
-**Version:** Earlier standalone TEST release
+**Version:** Earlier standalone release
 
 **Download:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DeadMansSwitch.apk)
 
@@ -161,7 +161,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support:** Android — APK
 
-**Version:** Earlier standalone TEST release
+**Version:** Earlier standalone release
 
 **Download:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecsServer.apk)
 
@@ -178,7 +178,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support:** Android — APK
 
-**Version:** Earlier standalone TEST release
+**Version:** Earlier standalone release
 
 **Download:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DevicesFinder.apk)
 
@@ -195,7 +195,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support:** Android — APK
 
-**Version:** Earlier standalone TEST release
+**Version:** Earlier standalone release
 
 **Download:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DigitalFootprintFinder.apk)
 
@@ -212,7 +212,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support:** Android — APK
 
-**Version:** Earlier standalone TEST release
+**Version:** Earlier standalone release
 
 **Download:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SimpleWebsitesCreator.apk)
 
@@ -229,7 +229,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support:** Android — APK
 
-**Version:** Earlier standalone TEST release
+**Version:** Earlier standalone release
 
 **Download:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecsNetwork-debug.apk)
 
@@ -246,7 +246,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Platform Support:** Android — APK
 
-**Version:** Earlier standalone TEST release
+**Version:** Earlier standalone release
 
 **Download:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/PhoneSpecs-debug.apk)
 
@@ -257,7 +257,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 <details>
 <summary>ButSystem v1.0.0 — Legacy Universal APK</summary>
 
-**Description:** The existing older APK was moved unchanged into Apps. It is not part of the new TEST distribution.
+**Description:** The existing older APK was moved unchanged into Apps. It is not part of the current release.
 
 [Download legacy APK](https://github.com/dedsec1121fk/DedSec-Project/raw/refs/heads/main/Apps/Android/Legacy/ButSystem-v1.0.0-universal.apk)
 
@@ -271,13 +271,13 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 [English version](#english)
 
-Οι παρακάτω λήψεις φιλοξενούνται στο δημόσιο αποθετήριο DedSec και λειτουργούν ανεξάρτητα από την ορατότητα του Android-Apps. Πρόκειται για δοκιμαστικές εκδόσεις· δεν πιστοποιείται πλήρης ισοδυναμία με τα αρχικά scripts ή λειτουργία σε κάθε πραγματική συσκευή.
+Κατέβασε τα αρχεία απευθείας από το DedSec-Project. Η συμβατότητα διαφέρει ανά συσκευή και ορισμένες εφαρμογές υποστηρίζουν μόνο μέρος των λειτουργιών του αρχικού script. Ο launcher χρησιμοποιεί πιστοποιητικό υπογραφής προέκδοσης.
 
 [Εκδόσεις](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.134-test-51304964933) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SHA256SUMS.txt)
 
 ### Εφαρμογές Android
 
-Ενημερώθηκαν ο Launcher 3.3.134 και τέσσερις αυτόνομες εφαρμογές. Οι υπόλοιπες εννέα διατηρούν τις προηγούμενες υπογραφές τους. Τα [προαιρετικά APK του F-Droid](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) περιλαμβάνουν Fennec, Thunderbird, HeliBoard, Unstoppable Wallet και πέντε πακέτα Termux. Τα Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem και File Explorer εμφανίζονται έξω από τους προεπιλεγμένους φακέλους. Η απεγκατάσταση από γκρι εικονίδιο αφαιρεί τη συντόμευση μετά από επιβεβαίωση. Επαναφορά από τις ρυθμίσεις του launcher. Αν μια αυτόνομη δοκιμαστική εφαρμογή έχει διαφορετική υπογραφή, κράτησε αντίγραφο των δεδομένων σου πριν αλλάξεις έκδοση.
+Ενημερώθηκαν ο Launcher 3.3.134 και τέσσερις αυτόνομες εφαρμογές. Οι υπόλοιπες εννέα διατηρούν τις προηγούμενες υπογραφές τους. Τα [προαιρετικά APK του F-Droid](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) περιλαμβάνουν Fennec, Thunderbird, HeliBoard, Unstoppable Wallet και πέντε πακέτα Termux. Τα Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem και File Explorer εμφανίζονται έξω από τους προεπιλεγμένους φακέλους. Η απεγκατάσταση από γκρι εικονίδιο αφαιρεί τη συντόμευση μετά από επιβεβαίωση. Επαναφορά από τις ρυθμίσεις του launcher. Αν μια αυτόνομη εφαρμογή έχει διαφορετική υπογραφή, κράτησε αντίγραφο των δεδομένων σου πριν αλλάξεις έκδοση.
 
 <details>
 <summary>DedSec Launcher</summary>
@@ -322,7 +322,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας** — Android — APK
 
-**Έκδοση** — 0.5 TEST
+**Έκδοση** — 0.5
 
 **Λήψη** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Android-Savior-0.5.apk)
 
@@ -339,7 +339,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας** — Android — APK
 
-**Έκδοση** — 1.3 TEST
+**Έκδοση** — 1.3
 
 **Λήψη** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSec-Scripts-Reader-1.3.apk)
 
@@ -356,7 +356,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας** — Android — APK
 
-**Έκδοση** — 0.2 TEST
+**Έκδοση** — 0.2
 
 **Λήψη** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Anti-Virus-0.2.apk)
 
@@ -373,7 +373,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
 
-**Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
+**Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
 **Λήψη:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/ButSystem.apk)
 
@@ -390,7 +390,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
 
-**Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
+**Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
 **Λήψη:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Connections.apk)
 
@@ -407,7 +407,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
 
-**Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
+**Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
 **Λήψη:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DeadMansSwitch.apk)
 
@@ -424,7 +424,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
 
-**Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
+**Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
 **Λήψη:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecsServer.apk)
 
@@ -441,7 +441,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
 
-**Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
+**Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
 **Λήψη:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DevicesFinder.apk)
 
@@ -458,7 +458,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
 
-**Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
+**Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
 **Λήψη:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DigitalFootprintFinder.apk)
 
@@ -475,7 +475,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
 
-**Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
+**Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
 **Λήψη:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SimpleWebsitesCreator.apk)
 
@@ -492,7 +492,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
 
-**Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
+**Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
 **Λήψη:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecsNetwork-debug.apk)
 
@@ -509,7 +509,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Υποστήριξη Πλατφόρμας:** Android — αυτόνομο APK
 
-**Έκδοση:** Προηγούμενη δοκιμαστική έκδοση (αυτόνομο APK)
+**Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
 **Λήψη:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/PhoneSpecs-debug.apk)
 
@@ -520,7 +520,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 <details>
 <summary>ButSystem v1.0.0 — Παλαιότερο Universal APK</summary>
 
-**Περιγραφή:** Το υπάρχον παλαιότερο αρχείο APK μεταφέρθηκε χωρίς αλλαγή από τον καταργημένο φάκελο στον νέο φάκελο Apps. Δεν αποτελεί μέρος της νέας δοκιμαστικής διανομής.
+**Περιγραφή:** Το υπάρχον παλαιότερο αρχείο APK μεταφέρθηκε χωρίς αλλαγή από τον καταργημένο φάκελο στον νέο φάκελο Apps. Δεν αποτελεί μέρος της τρέχουσας έκδοσης.
 
 [Λήψη παλαιότερου APK](https://github.com/dedsec1121fk/DedSec-Project/raw/refs/heads/main/Apps/Android/Legacy/ButSystem-v1.0.0-universal.apk)
 
