@@ -10,26 +10,26 @@
 
 Download these files directly from DedSec-Project. Compatibility varies by device, and some apps support only part of the original script’s functionality. The launcher uses a preview signing certificate.
 
-[Release](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.134-test-51304964933) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SHA256SUMS.txt)
+[Release](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.135-test-51372199022) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/SHA256SUMS.txt)
 
 ### Android Apps
 
-Launcher 3.3.134 and four standalone apps are updated. The nine other standalone builds retain their previous signatures. [Optional F-Droid APKs](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) include Fennec, Thunderbird, HeliBoard, Unstoppable Wallet and five Termux packages. Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem and File Explorer appear outside the default folders. Uninstall on a gray icon removes the shortcut after confirmation. Restore it in launcher settings. If a standalone app has a different signature, back up your data before changing versions.
+Launcher 3.3.135 and four standalone apps are updated. The nine other standalone builds retain their previous signatures. [Optional F-Droid APKs](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) include Fennec, Thunderbird, HeliBoard, Unstoppable Wallet and five Termux packages. The five Termux shortcuts share **Termux Family**. HeliBoard stays in **F-Droid Apps**. Tap a gray icon for alternatives and trade-offs. The launcher checks for updates on Sunday at 00:00 local time and retries missed checks. Choose Download, No or Later separately for the launcher, offline website and Save DedSec Project. Later reminds you in about 24 hours. Review pending downloads in Settings if notifications are off. Installing an APK still needs confirmation. Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem and File Explorer appear outside the default folders. Uninstall on a gray icon removes the shortcut after confirmation. Restore it in launcher settings. If a standalone app has a different signature, back up your data before changing versions.
 
 <details>
 <summary>DedSec Launcher</summary>
 
 **What It Helps With** — Customize your home screen, organize apps and download only the optional apps you choose.
 
-**Description** — ARM64 launcher for Android 8+. Home automatically fills gaps and lists folders first. The FK assistant offers optional offline models with verified downloads.
+**Description** — ARM64 launcher for Android 8+. Find Termux and its four add-ons in Termux Family. Review weekly downloads for the launcher, local website and project archive. Linux sessions can pause after inactivity.
 
 **Platform Support** — Android — APK
 
-**Version** — 3.3.134 — ARM64
+**Version** — 3.3.135 — ARM64
 
-**Download** — [DedSec-Launcher-3.3.134-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSec-Launcher-3.3.134-ARM64.apk)
+**Download** — [DedSec-Launcher-3.3.135-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSec-Launcher-3.3.135-ARM64.apk)
 
-**SHA-256** — `20514caa87a3ae771485a2d1146cf0c98010b7b089c4d945a352c6d09cf04254`
+**SHA-256** — `21eb3520ddfed7c3cf75d6b50e91d90088cf080bd95441bee21ceb7626ab7bd7`
 
 </details>
 
@@ -38,15 +38,15 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **What It Helps With** — Find, copy, move and organize files on Android.
 
-**Description** — Browse and copy files. Folder copies stop if the provider returns an incomplete listing. Compare a file against a SHA-256 digest or paste a SHA256SUMS list.
+**Description** — Create ZIP files with four compression settings. Preview ZIP, JAR and CBZ contents, extract unencrypted 7z archives and verify files with SHA-256.
 
 **Platform Support** — Android — APK
 
-**Version** — 1.27
+**Version** — 1.28
 
-**Download** — [File-Explorer-1.27.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/File-Explorer-1.27.apk)
+**Download** — [File-Explorer-1.28.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/File-Explorer-1.28.apk)
 
-**SHA-256** — `eef5c5fbad30dbdcf2065caf0c30c6af5d1aa0113fae36b413d6aa2f181361fe`
+**SHA-256** — `6accd61ee7ceac573c7ad1baacb985d51058d9ae50e11004f073a02860dcc034`
 
 </details>
 
@@ -61,9 +61,9 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version** — 0.5
 
-**Download** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Android-Savior-0.5.apk)
+**Download** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/Android-Savior-0.5.apk)
 
-**SHA-256** — `627c4e004b846246e144e7821e16a1fd490734582f3984f14ddeb2a97cf1b2fd`
+**SHA-256** — `b1b664e5fe773c3b0d62303ca1250f0878b85eabab2eaa6da6e6265371df4777`
 
 </details>
 
@@ -78,9 +78,9 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version** — 1.3
 
-**Download** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSec-Scripts-Reader-1.3.apk)
+**Download** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSec-Scripts-Reader-1.3.apk)
 
-**SHA-256** — `7c7556789273ada06803d93364d4dc83bd8b6bf8911c455b50b6cede52c49e1a`
+**SHA-256** — `ad8bec0001a9d19e53976b7b77f030964f2045840a2a3be9c529684a185b4850`
 
 </details>
 
@@ -95,9 +95,9 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version** — 0.2
 
-**Download** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Anti-Virus-0.2.apk)
+**Download** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/Anti-Virus-0.2.apk)
 
-**SHA-256** — `6e795bbc62c52ec109ccb5a1539ee53cb5e6970557c87b63a7b31d1953f3fa67`
+**SHA-256** — `45ab37ec2d239f468185a2ac3355a2b03bfeb61fa51a66488afb5295aa708478`
 
 </details>
 
@@ -112,7 +112,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version:** Earlier standalone release
 
-**Download:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/ButSystem.apk)
+**Download:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/ButSystem.apk)
 
 **SHA-256:** `f2d812f95ddfda646870bde85da53058839413afe43c23952e9fc127fbf7bb84`
 
@@ -129,7 +129,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version:** Earlier standalone release
 
-**Download:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Connections.apk)
+**Download:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/Connections.apk)
 
 **SHA-256:** `5bfd5fb3ba931ccf4a8c24ade187cf3d2062e13520079a47a552bd03bf1f247f`
 
@@ -146,7 +146,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version:** Earlier standalone release
 
-**Download:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DeadMansSwitch.apk)
+**Download:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DeadMansSwitch.apk)
 
 **SHA-256:** `ac7f80d0d4bfb757b8e0e4daab1ddad416749977919ae8f80a184a414a5abf3f`
 
@@ -163,7 +163,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version:** Earlier standalone release
 
-**Download:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecsServer.apk)
+**Download:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSecsServer.apk)
 
 **SHA-256:** `2bb35a02c60f5569a3d2afc444394e283543e26441c9e4ecc42088e35577bb86`
 
@@ -180,7 +180,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version:** Earlier standalone release
 
-**Download:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DevicesFinder.apk)
+**Download:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DevicesFinder.apk)
 
 **SHA-256:** `cc1cb9136729bda68271593ac2897059eb7d6ce8f8e1381661281c31b6f571ea`
 
@@ -197,7 +197,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version:** Earlier standalone release
 
-**Download:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DigitalFootprintFinder.apk)
+**Download:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DigitalFootprintFinder.apk)
 
 **SHA-256:** `21f94d7ec37640ca4a445a7b2747b953f96858987beb5807374e838b9355baf8`
 
@@ -214,7 +214,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version:** Earlier standalone release
 
-**Download:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SimpleWebsitesCreator.apk)
+**Download:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/SimpleWebsitesCreator.apk)
 
 **SHA-256:** `bcd947fefca900032a3d85cd90c5faac819ba2378aac6404bc2e292bd0a804bd`
 
@@ -231,7 +231,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version:** Earlier standalone release
 
-**Download:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecsNetwork-debug.apk)
+**Download:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSecsNetwork-debug.apk)
 
 **SHA-256:** `45e0c296cbf0877fe8b80180d42a50b29db57f7e342ef9507756391c2fb1676d`
 
@@ -248,7 +248,7 @@ Launcher 3.3.134 and four standalone apps are updated. The nine other standalone
 
 **Version:** Earlier standalone release
 
-**Download:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/PhoneSpecs-debug.apk)
+**Download:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/PhoneSpecs-debug.apk)
 
 **SHA-256:** `fd555ec3caa99f8cc7633b214867f82b528952e32218f9167e487c943fa38999`
 
@@ -278,7 +278,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [DedSecDesktop-Linux.tar.gz](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecDesktop-Linux.tar.gz)
+**Download:** [DedSecDesktop-Linux.tar.gz](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSecDesktop-Linux.tar.gz)
 
 **SHA-256:** `4620573fe73257f3f104334403d74603fdee977a2919277437195644c4f29508`
 
@@ -295,7 +295,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-desktop-runtime_0.2.3_amd64.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-desktop-runtime_0.2.3_amd64.deb)
+**Download:** [dedsec-desktop-runtime_0.2.3_amd64.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-desktop-runtime_0.2.3_amd64.deb)
 
 **SHA-256:** `2c18130630c31e31f3222f0c6ed0a252062e7f55f2348411f441c302a1e38456`
 
@@ -312,7 +312,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-desktop_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-desktop_0.2.3_all.deb)
+**Download:** [dedsec-desktop_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-desktop_0.2.3_all.deb)
 
 **SHA-256:** `a358f0b9465be31aa885c5ac672f706cfee44c6251c701e2482f49b814f17ad2`
 
@@ -329,7 +329,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-network_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-network_0.2.3_all.deb)
+**Download:** [dedsec-network_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-network_0.2.3_all.deb)
 
 **SHA-256:** `21d5c88d87e6a3247dd4aad37f51389971941172fd84dfdd72b8be5f1e3d351d`
 
@@ -346,7 +346,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-butsystem_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-butsystem_0.2.3_all.deb)
+**Download:** [dedsec-butsystem_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-butsystem_0.2.3_all.deb)
 
 **SHA-256:** `2ca9d659d9bd909dfff06271461b1fb264247538e396a745aac1400d78f50700`
 
@@ -363,7 +363,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-connections_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-connections_0.2.3_all.deb)
+**Download:** [dedsec-connections_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-connections_0.2.3_all.deb)
 
 **SHA-256:** `f19813d3792c72743398c28dad40ffb58a4c200e005efb2783b9af3d5cd3f923`
 
@@ -380,7 +380,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-deadmansswitch_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-deadmansswitch_0.2.3_all.deb)
+**Download:** [dedsec-deadmansswitch_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-deadmansswitch_0.2.3_all.deb)
 
 **SHA-256:** `b360a5e9104e89821e6f48f15b18426386ff76ae5073069d5557c3184da4edec`
 
@@ -397,7 +397,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-server_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-server_0.2.3_all.deb)
+**Download:** [dedsec-server_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-server_0.2.3_all.deb)
 
 **SHA-256:** `fc79aa059ab4db42b22545124c0906313218272f926c8d739e552df1a7b77fd9`
 
@@ -414,7 +414,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-devices_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-devices_0.2.3_all.deb)
+**Download:** [dedsec-devices_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-devices_0.2.3_all.deb)
 
 **SHA-256:** `d88568c5edc173e5477011ef226658d1ab64f41cd9d43e9435ced5d01863bb53`
 
@@ -431,7 +431,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-footprint_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-footprint_0.2.3_all.deb)
+**Download:** [dedsec-footprint_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-footprint_0.2.3_all.deb)
 
 **SHA-256:** `02b5c25bdd90387af06fa38a8908127799935e85dd7fb58ca90540104f3d174d`
 
@@ -448,7 +448,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-webcreator_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-webcreator_0.2.3_all.deb)
+**Download:** [dedsec-webcreator_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-webcreator_0.2.3_all.deb)
 
 **SHA-256:** `75b2111704003c7eb445d1b91f91edf984f4b97fdd47e570dd5c64404f10073a`
 
@@ -465,7 +465,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-phonespecs_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-phonespecs_0.2.3_all.deb)
+**Download:** [dedsec-phonespecs_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-phonespecs_0.2.3_all.deb)
 
 **SHA-256:** `c41d26efd7165e581238104827c634eb7fa2e413b14cc2fe55141350fc7a1459`
 
@@ -482,7 +482,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-fk_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-fk_0.2.3_all.deb)
+**Download:** [dedsec-fk_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-fk_0.2.3_all.deb)
 
 **SHA-256:** `e55794da80f9bf8ef057a09cdb4bf2649e320a8d9af198bbb9f784006203b614`
 
@@ -499,7 +499,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-transfer_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-transfer_0.2.3_all.deb)
+**Download:** [dedsec-transfer_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-transfer_0.2.3_all.deb)
 
 **SHA-256:** `b532a16cbe9ea921a794bff6ba6a5093e6ecc1895e8d5352a26d5483d39d197f`
 
@@ -516,7 +516,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Version:** 0.2.3
 
-**Download:** [dedsec-survival_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-survival_0.2.3_all.deb)
+**Download:** [dedsec-survival_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-survival_0.2.3_all.deb)
 
 **SHA-256:** `9b3013ccd29fb22685ef97115559d585d1edd8c34aeb811a3adb5c1ab97f7d87`
 
@@ -532,26 +532,26 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 Κατέβασε τα αρχεία απευθείας από το DedSec-Project. Η συμβατότητα διαφέρει ανά συσκευή και ορισμένες εφαρμογές υποστηρίζουν μόνο μέρος των λειτουργιών του αρχικού script. Ο launcher χρησιμοποιεί πιστοποιητικό υπογραφής προέκδοσης.
 
-[Εκδόσεις](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.134-test-51304964933) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SHA256SUMS.txt)
+[Εκδόσεις](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.135-test-51372199022) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/SHA256SUMS.txt)
 
 ### Εφαρμογές Android
 
-Ενημερώθηκαν ο Launcher 3.3.134 και τέσσερις αυτόνομες εφαρμογές. Οι υπόλοιπες εννέα διατηρούν τις προηγούμενες υπογραφές τους. Τα [προαιρετικά APK του F-Droid](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) περιλαμβάνουν Fennec, Thunderbird, HeliBoard, Unstoppable Wallet και πέντε πακέτα Termux. Τα Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem και File Explorer εμφανίζονται έξω από τους προεπιλεγμένους φακέλους. Η απεγκατάσταση από γκρι εικονίδιο αφαιρεί τη συντόμευση μετά από επιβεβαίωση. Επαναφορά από τις ρυθμίσεις του launcher. Αν μια αυτόνομη εφαρμογή έχει διαφορετική υπογραφή, κράτησε αντίγραφο των δεδομένων σου πριν αλλάξεις έκδοση.
+Ενημερώθηκαν ο Launcher 3.3.135 και τέσσερις αυτόνομες εφαρμογές. Οι υπόλοιπες εννέα διατηρούν τις προηγούμενες υπογραφές τους. Τα [προαιρετικά APK του F-Droid](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) περιλαμβάνουν Fennec, Thunderbird, HeliBoard, Unstoppable Wallet και πέντε πακέτα Termux. Οι πέντε συντομεύσεις Termux βρίσκονται στο **Termux Family**. Το HeliBoard μένει στο **F-Droid Apps**. Πάτησε γκρι εικονίδιο για πλεονεκτήματα και μειονεκτήματα. Ο έλεγχος γίνεται κάθε Κυριακή στις 00:00 τοπική ώρα και επαναλαμβάνεται αν χαθεί. Επίλεξε Λήψη, Όχι ή Αργότερα χωριστά για launcher, τοπικό ιστότοπο και Save DedSec Project. Η υπενθύμιση έρχεται περίπου σε 24 ώρες. Αν έκλεισες τις ειδοποιήσεις, δες τις εκκρεμείς λήψεις στις ρυθμίσεις. Η εγκατάσταση APK χρειάζεται επιβεβαίωση. Τα Fennec, Thunderbird, F-Droid, Unstoppable Wallet, ButSystem και File Explorer εμφανίζονται έξω από τους προεπιλεγμένους φακέλους. Η απεγκατάσταση από γκρι εικονίδιο αφαιρεί τη συντόμευση μετά από επιβεβαίωση. Επαναφορά από τις ρυθμίσεις του launcher. Αν μια αυτόνομη εφαρμογή έχει διαφορετική υπογραφή, κράτησε αντίγραφο των δεδομένων σου πριν αλλάξεις έκδοση.
 
 <details>
 <summary>DedSec Launcher</summary>
 
 **Τι Βοηθά Να Λύσετε** — Προσάρμοσε την αρχική οθόνη, οργάνωσε τις εφαρμογές και κατέβασε μόνο όσες επιλέγεις.
 
-**Περιγραφή** — Launcher ARM64 για Android 8+. Η αρχική οθόνη γεμίζει τα κενά και εμφανίζει πρώτα τους φακέλους. Ο βοηθός FK προσφέρει προαιρετικά τοπικά μοντέλα με έλεγχο λήψης.
+**Περιγραφή** — Launcher ARM64 για Android 8+. Βρες το Termux και τα τέσσερα πρόσθετα στο Termux Family. Επίλεξε ποιες εβδομαδιαίες ενημερώσεις θα κατεβάσεις για τον launcher, τον ιστότοπο και το τοπικό αρχείο του έργου. Οι συνεδρίες Linux έχουν προαιρετική παύση αδράνειας.
 
 **Υποστήριξη Πλατφόρμας** — Android — APK
 
-**Έκδοση** — 3.3.134 — ARM64
+**Έκδοση** — 3.3.135 — ARM64
 
-**Λήψη** — [DedSec-Launcher-3.3.134-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSec-Launcher-3.3.134-ARM64.apk)
+**Λήψη** — [DedSec-Launcher-3.3.135-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSec-Launcher-3.3.135-ARM64.apk)
 
-**SHA-256** — `20514caa87a3ae771485a2d1146cf0c98010b7b089c4d945a352c6d09cf04254`
+**SHA-256** — `21eb3520ddfed7c3cf75d6b50e91d90088cf080bd95441bee21ceb7626ab7bd7`
 
 </details>
 
@@ -560,15 +560,15 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Τι Βοηθά Να Λύσετε** — Βρες, αντέγραψε, μετακίνησε και οργάνωσε αρχεία στο Android.
 
-**Περιγραφή** — Περιήγηση και αντιγραφή αρχείων. Η αντιγραφή σταματά αν η λίστα φακέλου είναι ελλιπής. Σύγκρινε το αρχείο με SHA-256 ή επικόλλησε λίστα SHA256SUMS.
+**Περιγραφή** — Δημιούργησε ZIP με τέσσερις επιλογές συμπίεσης. Δες τα περιεχόμενα ZIP, JAR και CBZ, εξήγαγε μη κρυπτογραφημένα αρχεία 7z και έλεγξε αρχεία με SHA-256.
 
 **Υποστήριξη Πλατφόρμας** — Android — APK
 
-**Έκδοση** — 1.27
+**Έκδοση** — 1.28
 
-**Λήψη** — [File-Explorer-1.27.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/File-Explorer-1.27.apk)
+**Λήψη** — [File-Explorer-1.28.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/File-Explorer-1.28.apk)
 
-**SHA-256** — `eef5c5fbad30dbdcf2065caf0c30c6af5d1aa0113fae36b413d6aa2f181361fe`
+**SHA-256** — `6accd61ee7ceac573c7ad1baacb985d51058d9ae50e11004f073a02860dcc034`
 
 </details>
 
@@ -583,9 +583,9 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση** — 0.5
 
-**Λήψη** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Android-Savior-0.5.apk)
+**Λήψη** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/Android-Savior-0.5.apk)
 
-**SHA-256** — `627c4e004b846246e144e7821e16a1fd490734582f3984f14ddeb2a97cf1b2fd`
+**SHA-256** — `b1b664e5fe773c3b0d62303ca1250f0878b85eabab2eaa6da6e6265371df4777`
 
 </details>
 
@@ -600,9 +600,9 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση** — 1.3
 
-**Λήψη** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSec-Scripts-Reader-1.3.apk)
+**Λήψη** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSec-Scripts-Reader-1.3.apk)
 
-**SHA-256** — `7c7556789273ada06803d93364d4dc83bd8b6bf8911c455b50b6cede52c49e1a`
+**SHA-256** — `ad8bec0001a9d19e53976b7b77f030964f2045840a2a3be9c529684a185b4850`
 
 </details>
 
@@ -617,9 +617,9 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση** — 0.2
 
-**Λήψη** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Anti-Virus-0.2.apk)
+**Λήψη** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/Anti-Virus-0.2.apk)
 
-**SHA-256** — `6e795bbc62c52ec109ccb5a1539ee53cb5e6970557c87b63a7b31d1953f3fa67`
+**SHA-256** — `45ab37ec2d239f468185a2ac3355a2b03bfeb61fa51a66488afb5295aa708478`
 
 </details>
 
@@ -634,7 +634,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/ButSystem.apk)
+**Λήψη:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/ButSystem.apk)
 
 **SHA-256:** `f2d812f95ddfda646870bde85da53058839413afe43c23952e9fc127fbf7bb84`
 
@@ -651,7 +651,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/Connections.apk)
+**Λήψη:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/Connections.apk)
 
 **SHA-256:** `5bfd5fb3ba931ccf4a8c24ade187cf3d2062e13520079a47a552bd03bf1f247f`
 
@@ -668,7 +668,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DeadMansSwitch.apk)
+**Λήψη:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DeadMansSwitch.apk)
 
 **SHA-256:** `ac7f80d0d4bfb757b8e0e4daab1ddad416749977919ae8f80a184a414a5abf3f`
 
@@ -685,7 +685,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecsServer.apk)
+**Λήψη:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSecsServer.apk)
 
 **SHA-256:** `2bb35a02c60f5569a3d2afc444394e283543e26441c9e4ecc42088e35577bb86`
 
@@ -702,7 +702,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DevicesFinder.apk)
+**Λήψη:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DevicesFinder.apk)
 
 **SHA-256:** `cc1cb9136729bda68271593ac2897059eb7d6ce8f8e1381661281c31b6f571ea`
 
@@ -719,7 +719,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DigitalFootprintFinder.apk)
+**Λήψη:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DigitalFootprintFinder.apk)
 
 **SHA-256:** `21f94d7ec37640ca4a445a7b2747b953f96858987beb5807374e838b9355baf8`
 
@@ -736,7 +736,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/SimpleWebsitesCreator.apk)
+**Λήψη:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/SimpleWebsitesCreator.apk)
 
 **SHA-256:** `bcd947fefca900032a3d85cd90c5faac819ba2378aac6404bc2e292bd0a804bd`
 
@@ -753,7 +753,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecsNetwork-debug.apk)
+**Λήψη:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSecsNetwork-debug.apk)
 
 **SHA-256:** `45e0c296cbf0877fe8b80180d42a50b29db57f7e342ef9507756391c2fb1676d`
 
@@ -770,7 +770,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/PhoneSpecs-debug.apk)
+**Λήψη:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/PhoneSpecs-debug.apk)
 
 **SHA-256:** `fd555ec3caa99f8cc7633b214867f82b528952e32218f9167e487c943fa38999`
 
@@ -800,7 +800,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [DedSecDesktop-Linux.tar.gz](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/DedSecDesktop-Linux.tar.gz)
+**Λήψη:** [DedSecDesktop-Linux.tar.gz](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSecDesktop-Linux.tar.gz)
 
 **SHA-256:** `4620573fe73257f3f104334403d74603fdee977a2919277437195644c4f29508`
 
@@ -817,7 +817,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-desktop-runtime_0.2.3_amd64.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-desktop-runtime_0.2.3_amd64.deb)
+**Λήψη:** [dedsec-desktop-runtime_0.2.3_amd64.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-desktop-runtime_0.2.3_amd64.deb)
 
 **SHA-256:** `2c18130630c31e31f3222f0c6ed0a252062e7f55f2348411f441c302a1e38456`
 
@@ -834,7 +834,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-desktop_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-desktop_0.2.3_all.deb)
+**Λήψη:** [dedsec-desktop_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-desktop_0.2.3_all.deb)
 
 **SHA-256:** `a358f0b9465be31aa885c5ac672f706cfee44c6251c701e2482f49b814f17ad2`
 
@@ -851,7 +851,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-network_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-network_0.2.3_all.deb)
+**Λήψη:** [dedsec-network_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-network_0.2.3_all.deb)
 
 **SHA-256:** `21d5c88d87e6a3247dd4aad37f51389971941172fd84dfdd72b8be5f1e3d351d`
 
@@ -868,7 +868,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-butsystem_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-butsystem_0.2.3_all.deb)
+**Λήψη:** [dedsec-butsystem_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-butsystem_0.2.3_all.deb)
 
 **SHA-256:** `2ca9d659d9bd909dfff06271461b1fb264247538e396a745aac1400d78f50700`
 
@@ -885,7 +885,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-connections_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-connections_0.2.3_all.deb)
+**Λήψη:** [dedsec-connections_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-connections_0.2.3_all.deb)
 
 **SHA-256:** `f19813d3792c72743398c28dad40ffb58a4c200e005efb2783b9af3d5cd3f923`
 
@@ -902,7 +902,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-deadmansswitch_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-deadmansswitch_0.2.3_all.deb)
+**Λήψη:** [dedsec-deadmansswitch_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-deadmansswitch_0.2.3_all.deb)
 
 **SHA-256:** `b360a5e9104e89821e6f48f15b18426386ff76ae5073069d5557c3184da4edec`
 
@@ -919,7 +919,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-server_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-server_0.2.3_all.deb)
+**Λήψη:** [dedsec-server_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-server_0.2.3_all.deb)
 
 **SHA-256:** `fc79aa059ab4db42b22545124c0906313218272f926c8d739e552df1a7b77fd9`
 
@@ -936,7 +936,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-devices_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-devices_0.2.3_all.deb)
+**Λήψη:** [dedsec-devices_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-devices_0.2.3_all.deb)
 
 **SHA-256:** `d88568c5edc173e5477011ef226658d1ab64f41cd9d43e9435ced5d01863bb53`
 
@@ -953,7 +953,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-footprint_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-footprint_0.2.3_all.deb)
+**Λήψη:** [dedsec-footprint_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-footprint_0.2.3_all.deb)
 
 **SHA-256:** `02b5c25bdd90387af06fa38a8908127799935e85dd7fb58ca90540104f3d174d`
 
@@ -970,7 +970,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-webcreator_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-webcreator_0.2.3_all.deb)
+**Λήψη:** [dedsec-webcreator_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-webcreator_0.2.3_all.deb)
 
 **SHA-256:** `75b2111704003c7eb445d1b91f91edf984f4b97fdd47e570dd5c64404f10073a`
 
@@ -987,7 +987,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-phonespecs_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-phonespecs_0.2.3_all.deb)
+**Λήψη:** [dedsec-phonespecs_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-phonespecs_0.2.3_all.deb)
 
 **SHA-256:** `c41d26efd7165e581238104827c634eb7fa2e413b14cc2fe55141350fc7a1459`
 
@@ -1004,7 +1004,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-fk_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-fk_0.2.3_all.deb)
+**Λήψη:** [dedsec-fk_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-fk_0.2.3_all.deb)
 
 **SHA-256:** `e55794da80f9bf8ef057a09cdb4bf2649e320a8d9af198bbb9f784006203b614`
 
@@ -1021,7 +1021,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-transfer_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-transfer_0.2.3_all.deb)
+**Λήψη:** [dedsec-transfer_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-transfer_0.2.3_all.deb)
 
 **SHA-256:** `b532a16cbe9ea921a794bff6ba6a5093e6ecc1895e8d5352a26d5483d39d197f`
 
@@ -1038,7 +1038,7 @@ Individual DEB packages require the shared 0.2.3 amd64 runtime. The portable arc
 
 **Έκδοση:** 0.2.3
 
-**Λήψη:** [dedsec-survival_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.134-test-51304964933/dedsec-survival_0.2.3_all.deb)
+**Λήψη:** [dedsec-survival_0.2.3_all.deb](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/dedsec-survival_0.2.3_all.deb)
 
 **SHA-256:** `9b3013ccd29fb22685ef97115559d585d1edd8c34aeb811a3adb5c1ab97f7d87`
 

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "channel": "preview",
+  "packageName": "com.dedsec.applauncher",
+  "available": true,
+  "versionCode": 155,
+  "versionName": "3.3.135",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSec-Launcher-3.3.135-ARM64.apk",
+  "apkSha256": "21eb3520ddfed7c3cf75d6b50e91d90088cf080bd95441bee21ceb7626ab7bd7",
+  "apkBytes": 572787605,
+  "publishedAt": "2026-12-23T18:59:49Z",
+  "changes_en": [
+    "Termux Family, weekly download choices, Linux idle pause and File Explorer 1.28."
+  ],
+  "changes_el": [
+    "Termux Family, εβδομαδιαίες επιλογές λήψης, παύση Linux και File Explorer 1.28."
+  ]
+}
