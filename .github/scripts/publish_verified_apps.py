@@ -42,7 +42,7 @@ def publish():
     tag=cfg['tag']
     rows=cfg['assets']; scripts=cfg['scripts']
     def api(path):return json.loads(call('gh','api','repos/'+repo+'/'+path))
-    title='DedSec Apps '+cfg['launcherVersion']+' · ARM64 TEST'
+    title='DedSec Apps '+cfg['launcherVersion']+' · ARM64'
     def release():
         candidates=[r for r in api('releases?per_page=100') if r['tag_name']==tag or
                     (r['draft'] and r['name']==title and r['target_commitish']==cfg.get('draftCommit'))]
@@ -93,7 +93,7 @@ def publish():
         if not rel:
             rel=change('POST','releases',tag_name=tag,target_commitish=os.environ['GITHUB_SHA'],
                        name=title,draft=True,prerelease=True,make_latest='false',
-                       body='Android launcher and standalone packages, both Android Savior scripts and the unchanged Linux packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και τα υπάρχοντα πακέτα Linux. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
+                       body='Signed preview. Android launcher and standalone packages, both Android Savior scripts and the unchanged Linux packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και τα υπάρχοντα πακέτα Linux. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
         rid=rel['id']
         print('Release',rid,rel['tag_name'],rel['draft'],rel['prerelease'],rel['target_commitish'],flush=True)
         require(rel['name']==title,'Unexpected release title')
