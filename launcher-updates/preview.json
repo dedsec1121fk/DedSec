@@ -3,16 +3,16 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 155,
-  "versionName": "3.3.135",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.135-test-51372199022/DedSec-Launcher-3.3.135-ARM64.apk",
-  "apkSha256": "21eb3520ddfed7c3cf75d6b50e91d90088cf080bd95441bee21ceb7626ab7bd7",
-  "apkBytes": 572787605,
-  "publishedAt": "2026-12-23T18:59:49Z",
+  "versionCode": 156,
+  "versionName": "3.3.136",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.136-test-51442916966/DedSec-Launcher-3.3.136-ARM64.apk",
+  "apkSha256": "5251f48a5949a588086c5c70a022ddd144bddbd03d1606ef4796dcc36e0f646d",
+  "apkBytes": 572820373,
+  "publishedAt": "2026-12-23T22:20:42Z",
   "changes_en": [
-    "Termux Family, weekly download choices, Linux idle pause and File Explorer 1.28."
+    "Drag and resize widgets, reset Home and drawer folders, see mobile traffic and open App info from All Options."
   ],
   "changes_el": [
-    "Termux Family, εβδομαδιαίες επιλογές λήψης, παύση Linux και File Explorer 1.28."
+    "Μετακίνηση και αλλαγή μεγέθους widget, επαναφορά φακέλων, ταχύτητα δεδομένων κινητής και πληροφορίες εφαρμογής."
   ]
 }
