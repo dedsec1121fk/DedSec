@@ -1,6 +1,6 @@
-"""Publish the checksum-pinned Android test bundle and preserve the current Linux builds."""
+"""Publish the checksum-pinned Android test bundle with matching Linux packages."""
 from pathlib import Path
-import hashlib,json,os,re,subprocess,tempfile,shutil
+import zipfile,hashlib,json,os,re,subprocess,tempfile,shutil
 
 def call(*args):
     return subprocess.check_output(args,text=True).strip()
@@ -20,7 +20,7 @@ def validate_config(cfg):
     scripts=cfg['scripts']
     require(re.fullmatch(r'apps-v[0-9]+\.[0-9]+\.[0-9]+-test-[0-9]+',tag),'Unexpected tag')
     require(cfg['sourceTag']=='dedsec-launcher-'+tag[5:],'Unexpected source build')
-    require(len(rows)==29 and sum(a['platform']=='Android' for a in rows)==14 and sum(a['platform']=='Linux' for a in rows)==15,'Incomplete catalogue')
+    require(len(rows)==31 and sum(a['platform']=='Android' for a in rows)==14 and sum(a['platform']=='Linux' for a in rows)==17,'Incomplete catalogue')
     require({a['filename']:a['path'] for a in scripts}=={'Android-Savior.py':'Scripts/Developer Base/Android Savior.py','Android-Savior-el.py':'Scripts/Ελληνική Έκδοση/Βάση Προγραμματιστή/Android Savior.py'},'Unexpected scripts')
     require(len({a['filename'] for a in rows+scripts})==len(rows)+len(scripts),'Duplicate name')
     for a in rows+scripts:
@@ -28,6 +28,9 @@ def validate_config(cfg):
     for i,a in enumerate(rows):
         prefix='https://github.com/dedsec1121fk/'
         release='Android-Apps/releases/download/'+cfg['sourceTag'] if i<5 else 'DedSec-Project/releases/download/apps-v3.3.69-test-46317401079-46313097605'
+        if a['platform']=='Linux':
+            release='Android-Apps/releases/download/website-test-apps-3.3.100-linux-0.2.5'
+            require(a['version']=='0.2.5' and (a['filename']=='DedSecDesktop-Linux.tar.gz' or re.fullmatch(r'dedsec-[a-z-]+_0\.2\.5_(all|amd64)\.deb',a['filename'])),'Wrong Linux package')
         require(a['url']==prefix+release+'/'+a['filename'],'Unexpected source URL')
         require((a['platform']=='Android')==a['filename'].endswith('.apk'),'Wrong package type')
 
@@ -77,6 +80,13 @@ def publish():
             if i>=len(rows):shutil.copyfile(a['path'],path)
             else:run('curl','-fsSL','--retry','3','--max-time','600','--proto','=https','--proto-redir','=https','-o',str(path),a['url'])
             require(path.stat().st_size==a['bytes'] and sha(path)==a['sha256'],'Source checksum mismatch '+path.name)
+            if a['platform']=='Linux':
+                if path.suffix=='.deb':
+                    require(call('dpkg-deb','-f',path,'Version')==a['version'],'Linux version mismatch '+path.name)
+                    inventory=call('dpkg-deb','-c',path)
+                else:
+                    inventory=call('tar','-tzf',path)
+                require(not re.search(r'(?i)f-?droid|[.]apk(?:$|\s)|heliboard|fennec|thunderbird|com[.]termux',inventory),'Unexpected Android package in Linux '+path.name)
             if path.suffix=='.apk':
                 cert=call(signer,'verify','--print-certs',path)
                 if i<5:
@@ -85,15 +95,26 @@ def publish():
                     require("versionName='"+a['version']+"'" in meta,'Version mismatch')
                     print('Verified:',meta,flush=True)
             paths[path.name]=path
+        archive=cfg['launcherZip']
+        apk=rows[0]
+        require(archive['filename']==apk['filename'][:-4]+'.zip' and archive['url']==apk['url'][:-4]+'.zip','Unexpected launcher ZIP')
+        path=Path(work)/archive['filename']
+        run('curl','-fsSL','--retry','3','--max-time','600','--proto','=https','--proto-redir','=https','-o',str(path),archive['url'])
+        require(path.stat().st_size==archive['bytes'] and sha(path)==archive['sha256'],'Launcher ZIP mismatch')
+        with zipfile.ZipFile(path) as z:
+            require(z.namelist()==[apk['filename']] and z.infolist()[0].file_size==apk['bytes'],'Unexpected ZIP payload')
+            with z.open(apk['filename']) as stream:
+                require(hashlib.file_digest(stream,'sha256').hexdigest()==apk['sha256'],'Launcher ZIP contains a different APK')
+        paths[path.name]=path
         checksum=Path(work)/'SHA256SUMS.txt'
-        checksum.write_text(''.join(a['sha256']+'  '+a['filename']+'\n' for a in rows+scripts))
+        checksum.write_text(''.join(a['sha256']+'  '+a['filename']+'\n' for a in rows+scripts+[archive]))
         paths[checksum.name]=checksum
-        expected=rows+scripts+[dict(filename=checksum.name,bytes=checksum.stat().st_size,sha256=sha(checksum))]
+        expected=rows+scripts+[archive,dict(filename=checksum.name,bytes=checksum.stat().st_size,sha256=sha(checksum))]
         rel=release()
         if not rel:
             rel=change('POST','releases',tag_name=tag,target_commitish=os.environ['GITHUB_SHA'],
                        name=title,draft=True,prerelease=True,make_latest='false',
-                       body='Signed preview. Android launcher and standalone packages, both Android Savior scripts and the unchanged Linux packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και τα υπάρχοντα πακέτα Linux. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
+                       body='Signed preview. Android launcher and standalone packages, both Android Savior scripts and Linux 0.2.5 packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και πακέτα Linux 0.2.5. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
         rid=rel['id']
         print('Release',rid,rel['tag_name'],rel['draft'],rel['prerelease'],rel['target_commitish'],flush=True)
         require(rel['name']==title,'Unexpected release title')
