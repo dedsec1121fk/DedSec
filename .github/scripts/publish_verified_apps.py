@@ -27,14 +27,17 @@ def validate_config(cfg):
         require(re.fullmatch('[a-zA-Z0-9][a-zA-Z0-9._-]+',a['filename']) and re.fullmatch('[a-f0-9]{64}',a['sha256']) and 0<a['bytes']<2**31,'Invalid file metadata')
     for i,a in enumerate(rows):
         prefix='https://github.com/dedsec1121fk/'
-        release='Android-Apps/releases/download/'+cfg['sourceTag'] if i<5 else 'DedSec/releases/download/apps-v3.3.69-test-46317401079-46313097605'
+        release='Android-Apps/releases/download/'+cfg['sourceTag'] if i<5 else 'DedSec-Project/releases/download/apps-v3.3.69-test-46317401079-46313097605'
         require(a['url']==prefix+release+'/'+a['filename'],'Unexpected source URL')
         require((a['platform']=='Android')==a['filename'].endswith('.apk'),'Wrong package type')
 
 def publish():
     repo=os.environ['GITHUB_REPOSITORY']
-    require(repo=='dedsec1121fk/DedSec' and os.environ['GITHUB_REF']=='refs/heads/main','Wrong destination')
+    require(repo=='dedsec1121fk/DedSec-Project' and os.environ['GITHUB_REF']=='refs/heads/main','Wrong destination')
     cfg=json.loads(Path('.github/verified-apps-release.json').read_text())
+    # Retain the immutable historical request while following the repository rename.
+    for asset in cfg['assets']:
+        asset['url'] = asset['url'].replace('https://github.com/dedsec1121fk/DedSec/releases/download/', 'https://github.com/dedsec1121fk/DedSec-Project/releases/download/', 1)
     validate_config(cfg)
     tag=cfg['tag']
     rows=cfg['assets']; scripts=cfg['scripts']
