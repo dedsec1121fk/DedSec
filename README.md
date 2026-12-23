@@ -39,22 +39,22 @@ The **DedSec Project** is a broad educational toolkit for **Termux on Android, U
 
 <h2>Table of Contents</h2>
 
-* How To Install And Setup The DedSec Project
-* Website Help Paths
-* Settings & Configuration
-* Explore The Toolkit
+* [How To Install And Setup The DedSec Project](#how-to-install-and-setup-the-dedsec-project)
+* [Website Help Paths](#website-help-paths)
+* [Settings & Configuration](#settings--configuration)
+* [Explore The Toolkit](#explore-the-toolkit)
 * [Apps](#apps)
-* Developer Base
-* Network Tools
-* Personal Information Capture
-* Fake Pages
-* Games
-* Other Tools
-* No Category
-* Sponsors-Only
-* ButSystem.py (Exclusive)
-* Contact Us & Credits
-* Disclaimer & Terms of Use
+* [Developer Base](#developer-base)
+* [Network Tools](#network-tools)
+* [Personal Information Capture](#personal-information-capture-educational-use-only)
+* [Fake Pages](#fake-pages-educational-use-only)
+* [Games](#games)
+* [Other Tools](#other-tools)
+* [No Category](#no-category)
+* [Sponsors-Only](#sponsors-only)
+* [ButSystem.py (Exclusive)](#butsystempy-exclusive)
+* [Contact Us & Credits](#contact-us--credits)
+* [Disclaimer & Terms of Use](#disclaimer--terms-of-use)
 
 <a id="how-to-install-and-setup-the-dedsec-project"></a>
 
@@ -2914,22 +2914,22 @@ This project, including all associated tools, scripts, and documentation, is pro
 
 <h2>Περιεχόμενα</h2>
 
-* Πώς να Εγκαταστήσετε και να Ρυθμίσετε το DedSec Project
-* Διαδρομές Βοήθειας Ιστοσελίδας
-* Ρυθμίσεις και Παραμετροποίηση
-* Εξερευνήστε την Εργαλειοθήκη
+* [Πώς να Εγκαταστήσετε και να Ρυθμίσετε το DedSec Project](#greek-installation)
+* [Διαδρομές Βοήθειας Ιστοσελίδας](#greek-website-help)
+* [Ρυθμίσεις και Παραμετροποίηση](#greek-settings)
+* [Εξερευνήστε την Εργαλειοθήκη](#greek-toolkit)
 * [Εφαρμογές](#greek-apps)
-* Βάση Προγραμματιστή
-* Εργαλεία Δικτύου
-* Συλλογή Προσωπικών Πληροφοριών
-* Ψεύτικες Σελίδες
-* Παιχνίδια
-* Άλλα Εργαλεία
-* Χωρίς Κατηγορία
-* Μόνο για Χορηγούς
-* ButSystem.py (Αποκλειστικό)
-* Επικοινωνία και Συντελεστές
-* Αποποίηση Ευθύνης και Όροι Χρήσης
+* [Βάση Προγραμματιστή](#greek-developer-base)
+* [Εργαλεία Δικτύου](#greek-network-tools)
+* [Συλλογή Προσωπικών Πληροφοριών](#greek-personal-information-capture)
+* [Ψεύτικες Σελίδες](#greek-fake-pages)
+* [Παιχνίδια](#greek-games)
+* [Άλλα Εργαλεία](#greek-other-tools)
+* [Χωρίς Κατηγορία](#greek-no-category)
+* [Μόνο για Χορηγούς](#greek-sponsors-only)
+* [ButSystem.py (Αποκλειστικό)](#greek-butsystem)
+* [Επικοινωνία και Συντελεστές](#greek-contact)
+* [Αποποίηση Ευθύνης και Όροι Χρήσης](#greek-disclaimer)
 
 <a id="greek-installation"></a>
 
