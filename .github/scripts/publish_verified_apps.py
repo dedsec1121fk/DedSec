@@ -28,7 +28,7 @@ def validate_config(cfg):
     for i,a in enumerate(rows):
         prefix='https://github.com/dedsec1121fk/'
         release='Android-Apps/releases/download/'+cfg['sourceTag'] if i<5 else 'DedSec-Project/releases/download/apps-v3.3.69-test-46317401079-46313097605'
-        if a['platform']=='Linux':
+        if a.get('platform')=='Linux':
             release='Android-Apps/releases/download/website-test-apps-3.3.100-linux-0.2.5'
             require(a['version']=='0.2.5' and (a['filename']=='DedSecDesktop-Linux.tar.gz' or re.fullmatch(r'dedsec-[a-z-]+_0\.2\.5_(all|amd64)\.deb',a['filename'])),'Wrong Linux package')
         require(a['url']==prefix+release+'/'+a['filename'],'Unexpected source URL')
@@ -80,7 +80,7 @@ def publish():
             if i>=len(rows):shutil.copyfile(a['path'],path)
             else:run('curl','-fsSL','--retry','3','--max-time','600','--proto','=https','--proto-redir','=https','-o',str(path),a['url'])
             require(path.stat().st_size==a['bytes'] and sha(path)==a['sha256'],'Source checksum mismatch '+path.name)
-            if a['platform']=='Linux':
+            if a.get('platform')=='Linux':
                 if path.suffix=='.deb':
                     require(call('dpkg-deb','-f',path,'Version')==a['version'],'Linux version mismatch '+path.name)
                     inventory=call('dpkg-deb','-c',path)

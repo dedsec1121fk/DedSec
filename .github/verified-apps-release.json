@@ -458,5 +458,6 @@
     "url": "https://github.com/dedsec1121fk/Android-Apps/releases/download/dedsec-launcher-v3.3.136-test-51442916966/DedSec-Launcher-3.3.136-ARM64.zip",
     "bytes": 551795939,
     "sha256": "5d72502d103a675b5718ff7f12bbe7aea51677a545a0dfb9339aeed0757d1c0c"
-  }
+  },
+  "linuxVersion": "0.2.5"
 }
