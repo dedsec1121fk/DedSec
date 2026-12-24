@@ -3,16 +3,16 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 156,
-  "versionName": "3.3.136",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.136-test-51442916966/DedSec-Launcher-3.3.136-ARM64.apk",
-  "apkSha256": "5251f48a5949a588086c5c70a022ddd144bddbd03d1606ef4796dcc36e0f646d",
+  "versionCode": 157,
+  "versionName": "3.3.137",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.137-test-51510906629/DedSec-Launcher-3.3.137-ARM64.apk",
+  "apkSha256": "e948afdab4f380b5b5244566eb47092def735d6e77bae76f22bd9e6e93823242",
   "apkBytes": 572820373,
-  "publishedAt": "2026-12-23T22:20:42Z",
+  "publishedAt": "2026-12-24T06:01:17Z",
   "changes_en": [
-    "Drag and resize widgets, reset Home and drawer folders, see mobile traffic and open App info from All Options."
+    "Choose saved Linux sessions, transfer files through Buildroot and browse 7z archives in File Explorer 1.29."
   ],
   "changes_el": [
-    "Μετακίνηση και αλλαγή μεγέθους widget, επαναφορά φακέλων, ταχύτητα δεδομένων κινητής και πληροφορίες εφαρμογής."
+    "Επιλογή αποθηκευμένων συνεδριών Linux, μεταφορά αρχείων μέσω Buildroot και προβολή αρχείων 7z στην Εξερεύνηση αρχείων 1.29."
   ]
 }
