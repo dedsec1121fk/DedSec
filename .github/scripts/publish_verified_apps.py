@@ -46,6 +46,8 @@ def publish():
     rows=cfg['assets']; scripts=cfg['scripts']
     def api(path):return json.loads(call('gh','api','repos/'+repo+'/'+path))
     title='DedSec Apps '+cfg['launcherVersion']+' · ARM64'
+    require(tag.startswith("apps-v"+cfg["launcherVersion"]+"-test-"),"Launcher version mismatch")
+    notes=Path('Apps/Release-Notes')/(cfg['launcherVersion']+'.md')
     def release():
         candidates=[r for r in api('releases?per_page=100') if r['tag_name']==tag or
                     (r['draft'] and r['name']==title and r['target_commitish']==cfg.get('draftCommit'))]
@@ -114,7 +116,7 @@ def publish():
         if not rel:
             rel=change('POST','releases',tag_name=tag,target_commitish=os.environ['GITHUB_SHA'],
                        name=title,draft=True,prerelease=True,make_latest='false',
-                       body='Signed preview. Android launcher and standalone packages, both Android Savior scripts and Linux 0.2.5 packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και πακέτα Linux 0.2.5. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
+                       body=notes.read_text(encoding='utf-8').strip() if notes.is_file() else 'Signed preview. Android launcher and standalone packages, both Android Savior scripts and Linux 0.2.5 packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και πακέτα Linux 0.2.5. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
         rid=rel['id']
         print('Release',rid,rel['tag_name'],rel['draft'],rel['prerelease'],rel['target_commitish'],flush=True)
         require(rel['name']==title,'Unexpected release title')
