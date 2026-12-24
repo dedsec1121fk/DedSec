@@ -3,16 +3,18 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 157,
-  "versionName": "3.3.137",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.137-test-51510906629/DedSec-Launcher-3.3.137-ARM64.apk",
-  "apkSha256": "e948afdab4f380b5b5244566eb47092def735d6e77bae76f22bd9e6e93823242",
-  "apkBytes": 573152149,
-  "publishedAt": "2026-12-24T06:01:17Z",
+  "versionCode": 158,
+  "versionName": "3.3.138",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSec-Launcher-3.3.138-ARM64.apk",
+  "apkSha256": "377eaf9168de9057cee21a2d1a75f7f6787c0d90c84eb0fe84117591d17989ba",
+  "apkBytes": 573156245,
+  "publishedAt": "2026-12-24T17:03:02Z",
   "changes_en": [
-    "Choose saved Linux sessions, transfer files through Buildroot and browse 7z archives in File Explorer 1.29."
+    "Long-press a widget and drag an edge to resize it.",
+    "F-Droid Apps now includes Thunderbird, F-Droid and the optional Unstoppable Wallet shortcut. Loading Screen was removed."
   ],
   "changes_el": [
-    "Επιλογή αποθηκευμένων συνεδριών Linux, μεταφορά αρχείων μέσω Buildroot και προβολή αρχείων 7z στην Εξερεύνηση αρχείων 1.29."
+    "Κράτησε πατημένο ένα widget και σύρε μια πλευρά του για αλλαγή μεγέθους.",
+    "Στον φάκελο F-Droid Apps θα βρεις πλέον Thunderbird, F-Droid και την προαιρετική συντόμευση του Unstoppable Wallet. Το Loading Screen αφαιρέθηκε."
   ]
 }
