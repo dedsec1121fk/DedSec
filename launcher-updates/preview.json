@@ -7,7 +7,7 @@
   "versionName": "3.3.137",
   "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.137-test-51510906629/DedSec-Launcher-3.3.137-ARM64.apk",
   "apkSha256": "e948afdab4f380b5b5244566eb47092def735d6e77bae76f22bd9e6e93823242",
-  "apkBytes": 572820373,
+  "apkBytes": 573152149,
   "publishedAt": "2026-12-24T06:01:17Z",
   "changes_en": [
     "Choose saved Linux sessions, transfer files through Buildroot and browse 7z archives in File Explorer 1.29."
