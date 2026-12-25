@@ -3,18 +3,16 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 158,
-  "versionName": "3.3.138",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSec-Launcher-3.3.138-ARM64.apk",
-  "apkSha256": "377eaf9168de9057cee21a2d1a75f7f6787c0d90c84eb0fe84117591d17989ba",
-  "apkBytes": 573156245,
-  "publishedAt": "2026-12-24T17:03:02Z",
+  "versionCode": 159,
+  "versionName": "3.3.139",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSec-Launcher-3.3.139-ARM64.apk",
+  "apkSha256": "e6075c65b8ab817e4ff9c146651ffa3d4a5fca07a6e639d9ccea9daf3ec5df01",
+  "apkBytes": 573160341,
+  "publishedAt": "2026-12-25T00:15:25Z",
   "changes_en": [
-    "Long-press a widget and drag an edge to resize it.",
-    "F-Droid Apps now includes Thunderbird, F-Droid and the optional Unstoppable Wallet shortcut. Loading Screen was removed."
+    "Reset icon positions now restores the Unstoppable Wallet shortcut in Favorites, Pre-Installed Apps and F-Droid Apps. No wallet app is installed."
   ],
   "changes_el": [
-    "Κράτησε πατημένο ένα widget και σύρε μια πλευρά του για αλλαγή μεγέθους.",
-    "Στον φάκελο F-Droid Apps θα βρεις πλέον Thunderbird, F-Droid και την προαιρετική συντόμευση του Unstoppable Wallet. Το Loading Screen αφαιρέθηκε."
+    "Η Επαναφορά θέσεων εικονιδίων επαναφέρει τη συντόμευση του Unstoppable Wallet στα Αγαπημένα, στις Προεγκατεστημένες εφαρμογές και στον φάκελο F-Droid Apps χωρίς να εγκαθιστά την εφαρμογή."
   ]
 }

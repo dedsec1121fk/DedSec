@@ -10,26 +10,34 @@
 
 Download these files directly from DedSec-Project. Compatibility varies by device, and some apps support only part of the original script’s functionality. The launcher uses a preview signing certificate.
 
-[Release](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.138-test-51618035852) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/SHA256SUMS.txt)
+[Release](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.139-test-51683074561) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/SHA256SUMS.txt)
 
 ### Android Apps
 
-[Launcher 3.3.138 release notes](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.138-test-51618035852) · Signed ARM64 preview. [Optional F-Droid APKs](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) include Fennec, Thunderbird, HeliBoard, Unstoppable Wallet and five Termux packages. Long-press a widget to move it. Drag a handle to resize it from that edge. Only supported edges show handles. In Settings, choose Reset Home and drawer to rebuild folders after restoring a backup. This makes hidden apps visible again. CELL shows download and upload rates in bytes per second. The five Termux shortcuts share **Termux Family**. **F-Droid Apps** contains F-Droid, Thunderbird, HeliBoard and Unstoppable Wallet. The wallet is an optional shortcut. Tap it to install from the repository or F-Droid, or choose **Uninstall** to remove the shortcut. Loading Screen has been removed from the launcher. The launcher checks for updates on Sunday at 00:00 local time and retries missed checks. Choose Download, No or Later separately for the launcher, offline website and Save DedSec Project. Later reminds you in about 24 hours. Review pending downloads in Settings if notifications are off. Installing an APK still needs confirmation. Fennec, ButSystem and File Explorer stay outside the default folders. Uninstall on a gray icon removes the shortcut after confirmation. Restore it in launcher settings. If a standalone app has a different signature, back up your data before changing versions.
+[Launcher 3.3.139 release notes](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.139-test-51683074561) · Signed ARM64 preview. [Optional F-Droid APKs](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) include Fennec, Thunderbird, HeliBoard, Unstoppable Wallet and five Termux packages.
+
+Long-press a widget to move it. Drag one of the handles to resize it.
+
+**Missing the Unstoppable Wallet shortcut?** Choose **Settings → Reset icon positions**. This resets icon positions and restores the shortcut in Favorites, Pre-Installed Apps and F-Droid Apps. It keeps your other favorites and folders. **Reset Home and drawer** also restores the shortcut, rebuilds the layout and makes hidden apps visible again. Neither option installs the wallet.
+
+CELL shows download and upload rates in bytes per second. The five Termux shortcuts share **Termux Family**. **F-Droid Apps** contains F-Droid, Thunderbird, HeliBoard and Unstoppable Wallet. The wallet is an optional shortcut. Tap it to install from the repository or F-Droid, or choose **Uninstall** to remove the shortcut.
+
+The launcher checks for updates on Sunday at 00:00 local time and retries missed checks. Choose Download, No or Later separately for the launcher, offline website and Save DedSec Project. Later reminds you in about 24 hours. Review pending downloads in Settings if notifications are off. Installing an APK still needs confirmation. Fennec, ButSystem and File Explorer stay outside the default folders. Uninstall on a gray icon removes the shortcut after confirmation. Restore it in launcher settings. If a standalone app has a different signature, back up your data before changing versions.
 
 <details>
 <summary>DedSec Launcher</summary>
 
 **What It Helps With** — Customize your home screen, organize apps and download only the optional apps you choose.
 
-**Description** — ARM64 launcher for Android 8+. Long-press a widget to move it or drag an edge to resize it. F-Droid Apps groups F-Droid, Thunderbird, HeliBoard and the optional Unstoppable Wallet shortcut.
+**Description** — ARM64 launcher for Android 8+. Choose Reset icon positions to restore the Unstoppable Wallet shortcut in Favorites, Pre-Installed Apps and F-Droid Apps. The wallet stays optional.
 
 **Platform Support** — Android — APK
 
-**Version** — 3.3.138 — ARM64
+**Version** — 3.3.139 — ARM64
 
-**Download** — [DedSec-Launcher-3.3.138-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSec-Launcher-3.3.138-ARM64.apk) · [ZIP](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSec-Launcher-3.3.138-ARM64.zip)
+**Download** — [DedSec-Launcher-3.3.139-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSec-Launcher-3.3.139-ARM64.apk) · [ZIP](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSec-Launcher-3.3.139-ARM64.zip)
 
-**SHA-256** — `377eaf9168de9057cee21a2d1a75f7f6787c0d90c84eb0fe84117591d17989ba`
+**SHA-256** — `e6075c65b8ab817e4ff9c146651ffa3d4a5fca07a6e639d9ccea9daf3ec5df01`
 
 </details>
 
@@ -44,9 +52,9 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version** — 1.29
 
-**Download** — [File-Explorer-1.29.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/File-Explorer-1.29.apk)
+**Download** — [File-Explorer-1.29.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/File-Explorer-1.29.apk)
 
-**SHA-256** — `cf6d0af9a100fdb753ea9b83f37a9e4ed1b280b53d25d047299d4bd72e41e23a`
+**SHA-256** — `edc13c3aa3a25c1c8c936ff38e054085aa7c1770dbe0bb3e6eef1b03cd1ec1ce`
 
 </details>
 
@@ -61,9 +69,9 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version** — 0.5
 
-**Download** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/Android-Savior-0.5.apk)
+**Download** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/Android-Savior-0.5.apk)
 
-**SHA-256** — `55c1bfcabc5de0182cb4e5ef69eb81cf1cc7da700872bb2ccf6d66003916fe22`
+**SHA-256** — `e7a67daf5d78fff486e612829f3640400e4b72fe4270993dd1cfaed79b64343b`
 
 </details>
 
@@ -78,9 +86,9 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version** — 1.3
 
-**Download** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSec-Scripts-Reader-1.3.apk)
+**Download** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSec-Scripts-Reader-1.3.apk)
 
-**SHA-256** — `55a26a6324fb42ff40d06fbe293baf5f9a33b3ec8e859fb3b92b4e2cb0b55bb6`
+**SHA-256** — `6ca63ac8cd57c6f08cd46ac96b93287e75dc3e9f20c62dfcc4798b89a1ade704`
 
 </details>
 
@@ -95,9 +103,9 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version** — 0.2
 
-**Download** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/Anti-Virus-0.2.apk)
+**Download** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/Anti-Virus-0.2.apk)
 
-**SHA-256** — `aacc6d0281194114cf4809aae46467a44fb7d704387e80ae961f6870092974f7`
+**SHA-256** — `b5b1fc94ce18f3c4a4811a822bf9d74d769816cc1df8be7d404d9aded66ccdbc`
 
 </details>
 
@@ -112,7 +120,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version:** Earlier standalone release
 
-**Download:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/ButSystem.apk)
+**Download:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/ButSystem.apk)
 
 **SHA-256:** `f2d812f95ddfda646870bde85da53058839413afe43c23952e9fc127fbf7bb84`
 
@@ -129,7 +137,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version:** Earlier standalone release
 
-**Download:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/Connections.apk)
+**Download:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/Connections.apk)
 
 **SHA-256:** `5bfd5fb3ba931ccf4a8c24ade187cf3d2062e13520079a47a552bd03bf1f247f`
 
@@ -146,7 +154,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version:** Earlier standalone release
 
-**Download:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DeadMansSwitch.apk)
+**Download:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DeadMansSwitch.apk)
 
 **SHA-256:** `ac7f80d0d4bfb757b8e0e4daab1ddad416749977919ae8f80a184a414a5abf3f`
 
@@ -163,7 +171,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version:** Earlier standalone release
 
-**Download:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSecsServer.apk)
+**Download:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSecsServer.apk)
 
 **SHA-256:** `2bb35a02c60f5569a3d2afc444394e283543e26441c9e4ecc42088e35577bb86`
 
@@ -180,7 +188,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version:** Earlier standalone release
 
-**Download:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DevicesFinder.apk)
+**Download:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DevicesFinder.apk)
 
 **SHA-256:** `cc1cb9136729bda68271593ac2897059eb7d6ce8f8e1381661281c31b6f571ea`
 
@@ -197,7 +205,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version:** Earlier standalone release
 
-**Download:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DigitalFootprintFinder.apk)
+**Download:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DigitalFootprintFinder.apk)
 
 **SHA-256:** `21f94d7ec37640ca4a445a7b2747b953f96858987beb5807374e838b9355baf8`
 
@@ -214,7 +222,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version:** Earlier standalone release
 
-**Download:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/SimpleWebsitesCreator.apk)
+**Download:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/SimpleWebsitesCreator.apk)
 
 **SHA-256:** `bcd947fefca900032a3d85cd90c5faac819ba2378aac6404bc2e292bd0a804bd`
 
@@ -231,7 +239,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version:** Earlier standalone release
 
-**Download:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSecsNetwork-debug.apk)
+**Download:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSecsNetwork-debug.apk)
 
 **SHA-256:** `45e0c296cbf0877fe8b80180d42a50b29db57f7e342ef9507756391c2fb1676d`
 
@@ -248,7 +256,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Version:** Earlier standalone release
 
-**Download:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/PhoneSpecs-debug.apk)
+**Download:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/PhoneSpecs-debug.apk)
 
 **SHA-256:** `fd555ec3caa99f8cc7633b214867f82b528952e32218f9167e487c943fa38999`
 
@@ -273,26 +281,34 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 Κατέβασε τα αρχεία απευθείας από το DedSec-Project. Η συμβατότητα διαφέρει ανά συσκευή και ορισμένες εφαρμογές υποστηρίζουν μόνο μέρος των λειτουργιών του αρχικού script. Ο launcher χρησιμοποιεί πιστοποιητικό υπογραφής προέκδοσης.
 
-[Εκδόσεις](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.138-test-51618035852) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/SHA256SUMS.txt)
+[Εκδόσεις](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.139-test-51683074561) · [SHA-256](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/SHA256SUMS.txt)
 
 ### Εφαρμογές Android
 
-[Αλλαγές στον Launcher 3.3.138](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.138-test-51618035852) · Υπογεγραμμένη δοκιμαστική έκδοση ARM64. Τα [προαιρετικά APK του F-Droid](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) περιλαμβάνουν Fennec, Thunderbird, HeliBoard, Unstoppable Wallet και πέντε πακέτα Termux. Κράτησε πατημένο ένα widget για μετακίνηση. Για αλλαγή μεγέθους σύρε μία από τις λαβές που εμφανίζονται στις διαθέσιμες πλευρές. Στις Ρυθμίσεις επίλεξε Επαναφορά αρχικής και συρταριού για επαναφορά φακέλων μετά από αντίγραφο ασφαλείας. Οι κρυφές εφαρμογές θα εμφανιστούν ξανά. Το CELL δείχνει ταχύτητα λήψης και αποστολής σε byte ανά δευτερόλεπτο. Οι πέντε συντομεύσεις Termux βρίσκονται στο **Termux Family**. Στον φάκελο **F-Droid Apps** θα βρεις F-Droid, Thunderbird, HeliBoard και Unstoppable Wallet. Το πορτοφόλι είναι προαιρετικό. Πάτησε τη συντόμευση για εγκατάσταση από το αποθετήριο ή το F-Droid ή επίλεξε **Απεγκατάσταση** για να αφαιρέσεις τη συντόμευση. Το Loading Screen αφαιρέθηκε από τον launcher. Ο έλεγχος γίνεται κάθε Κυριακή στις 00:00 τοπική ώρα και επαναλαμβάνεται αν χαθεί. Επίλεξε Λήψη, Όχι ή Αργότερα χωριστά για launcher, τοπικό ιστότοπο και Save DedSec Project. Η υπενθύμιση έρχεται περίπου σε 24 ώρες. Αν έκλεισες τις ειδοποιήσεις, δες τις εκκρεμείς λήψεις στις ρυθμίσεις. Η εγκατάσταση APK χρειάζεται επιβεβαίωση. Τα Fennec, ButSystem και File Explorer παραμένουν έξω από τους προεπιλεγμένους φακέλους. Η απεγκατάσταση από γκρι εικονίδιο αφαιρεί τη συντόμευση μετά από επιβεβαίωση. Επαναφορά από τις ρυθμίσεις του launcher. Αν μια αυτόνομη εφαρμογή έχει διαφορετική υπογραφή, κράτησε αντίγραφο των δεδομένων σου πριν αλλάξεις έκδοση.
+[Αλλαγές στον Launcher 3.3.139](https://github.com/dedsec1121fk/DedSec-Project/releases/tag/apps-v3.3.139-test-51683074561) · Υπογεγραμμένη δοκιμαστική έκδοση ARM64. Τα [προαιρετικά APK του F-Droid](https://github.com/dedsec1121fk/DedSec-Project/tree/main/Apps/F-Droid) περιλαμβάνουν Fennec, Thunderbird, HeliBoard, Unstoppable Wallet και πέντε πακέτα Termux.
+
+Κράτησε πατημένο ένα widget για να το μετακινήσεις. Για αλλαγή μεγέθους σύρε μία από τις λαβές του.
+
+**Λείπει η συντόμευση του Unstoppable Wallet;** Επίλεξε **Ρυθμίσεις → Επαναφορά θέσεων εικονιδίων**. Η συντόμευση επιστρέφει στα Αγαπημένα, στις Προεγκατεστημένες εφαρμογές και στον φάκελο F-Droid Apps. Τα εικονίδια αλλάζουν θέση, αλλά διατηρείς τα υπόλοιπα αγαπημένα και τους φακέλους σου. Η **Επαναφορά αρχικής και συρταριού** επαναφέρει επίσης τη συντόμευση, δημιουργεί ξανά τη διάταξη και εμφανίζει τις κρυφές εφαρμογές. Καμία επιλογή δεν εγκαθιστά το πορτοφόλι.
+
+Το CELL δείχνει ταχύτητα λήψης και αποστολής σε byte ανά δευτερόλεπτο. Οι πέντε συντομεύσεις Termux βρίσκονται στο **Termux Family**. Στον φάκελο **F-Droid Apps** θα βρεις F-Droid, Thunderbird, HeliBoard και Unstoppable Wallet. Το πορτοφόλι είναι προαιρετικό. Πάτησε τη συντόμευση για εγκατάσταση από το αποθετήριο ή το F-Droid ή επίλεξε **Απεγκατάσταση** για να αφαιρέσεις τη συντόμευση.
+
+Ο έλεγχος γίνεται κάθε Κυριακή στις 00:00 τοπική ώρα και επαναλαμβάνεται αν χαθεί. Επίλεξε Λήψη, Όχι ή Αργότερα χωριστά για launcher, τοπικό ιστότοπο και Save DedSec Project. Η υπενθύμιση έρχεται περίπου σε 24 ώρες. Αν έκλεισες τις ειδοποιήσεις, δες τις εκκρεμείς λήψεις στις ρυθμίσεις. Η εγκατάσταση APK χρειάζεται επιβεβαίωση. Τα Fennec, ButSystem και File Explorer παραμένουν έξω από τους προεπιλεγμένους φακέλους. Η απεγκατάσταση από γκρι εικονίδιο αφαιρεί τη συντόμευση μετά από επιβεβαίωση. Επαναφορά από τις ρυθμίσεις του launcher. Αν μια αυτόνομη εφαρμογή έχει διαφορετική υπογραφή, κράτησε αντίγραφο των δεδομένων σου πριν αλλάξεις έκδοση.
 
 <details>
 <summary>DedSec Launcher</summary>
 
 **Τι Βοηθά Να Λύσετε** — Προσάρμοσε την αρχική οθόνη, οργάνωσε τις εφαρμογές και κατέβασε μόνο όσες επιλέγεις.
 
-**Περιγραφή** — Launcher ARM64 για Android 8 και νεότερες εκδόσεις. Κράτησε πατημένο ένα widget για μετακίνηση ή σύρε μια πλευρά του για αλλαγή μεγέθους. Στον φάκελο F-Droid Apps θα βρεις F-Droid, Thunderbird, HeliBoard και την προαιρετική συντόμευση του Unstoppable Wallet.
+**Περιγραφή** — Launcher ARM64 για Android 8 και νεότερες εκδόσεις. Με την Επαναφορά θέσεων εικονιδίων, η συντόμευση του Unstoppable Wallet επιστρέφει στα Αγαπημένα, στις Προεγκατεστημένες εφαρμογές και στον φάκελο F-Droid Apps. Η εγκατάσταση παραμένει προαιρετική.
 
 **Υποστήριξη Πλατφόρμας** — Android — APK
 
-**Έκδοση** — 3.3.138 — ARM64
+**Έκδοση** — 3.3.139 — ARM64
 
-**Λήψη** — [DedSec-Launcher-3.3.138-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSec-Launcher-3.3.138-ARM64.apk) · [ZIP](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSec-Launcher-3.3.138-ARM64.zip)
+**Λήψη** — [DedSec-Launcher-3.3.139-ARM64.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSec-Launcher-3.3.139-ARM64.apk) · [ZIP](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSec-Launcher-3.3.139-ARM64.zip)
 
-**SHA-256** — `377eaf9168de9057cee21a2d1a75f7f6787c0d90c84eb0fe84117591d17989ba`
+**SHA-256** — `e6075c65b8ab817e4ff9c146651ffa3d4a5fca07a6e639d9ccea9daf3ec5df01`
 
 </details>
 
@@ -307,9 +323,9 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση** — 1.29
 
-**Λήψη** — [File-Explorer-1.29.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/File-Explorer-1.29.apk)
+**Λήψη** — [File-Explorer-1.29.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/File-Explorer-1.29.apk)
 
-**SHA-256** — `cf6d0af9a100fdb753ea9b83f37a9e4ed1b280b53d25d047299d4bd72e41e23a`
+**SHA-256** — `edc13c3aa3a25c1c8c936ff38e054085aa7c1770dbe0bb3e6eef1b03cd1ec1ce`
 
 </details>
 
@@ -324,9 +340,9 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση** — 0.5
 
-**Λήψη** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/Android-Savior-0.5.apk)
+**Λήψη** — [Android-Savior-0.5.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/Android-Savior-0.5.apk)
 
-**SHA-256** — `55c1bfcabc5de0182cb4e5ef69eb81cf1cc7da700872bb2ccf6d66003916fe22`
+**SHA-256** — `e7a67daf5d78fff486e612829f3640400e4b72fe4270993dd1cfaed79b64343b`
 
 </details>
 
@@ -341,9 +357,9 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση** — 1.3
 
-**Λήψη** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSec-Scripts-Reader-1.3.apk)
+**Λήψη** — [DedSec-Scripts-Reader-1.3.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSec-Scripts-Reader-1.3.apk)
 
-**SHA-256** — `55a26a6324fb42ff40d06fbe293baf5f9a33b3ec8e859fb3b92b4e2cb0b55bb6`
+**SHA-256** — `6ca63ac8cd57c6f08cd46ac96b93287e75dc3e9f20c62dfcc4798b89a1ade704`
 
 </details>
 
@@ -358,9 +374,9 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση** — 0.2
 
-**Λήψη** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/Anti-Virus-0.2.apk)
+**Λήψη** — [Anti-Virus-0.2.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/Anti-Virus-0.2.apk)
 
-**SHA-256** — `aacc6d0281194114cf4809aae46467a44fb7d704387e80ae961f6870092974f7`
+**SHA-256** — `b5b1fc94ce18f3c4a4811a822bf9d74d769816cc1df8be7d404d9aded66ccdbc`
 
 </details>
 
@@ -375,7 +391,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/ButSystem.apk)
+**Λήψη:** [ButSystem.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/ButSystem.apk)
 
 **SHA-256:** `f2d812f95ddfda646870bde85da53058839413afe43c23952e9fc127fbf7bb84`
 
@@ -392,7 +408,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/Connections.apk)
+**Λήψη:** [Connections.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/Connections.apk)
 
 **SHA-256:** `5bfd5fb3ba931ccf4a8c24ade187cf3d2062e13520079a47a552bd03bf1f247f`
 
@@ -409,7 +425,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DeadMansSwitch.apk)
+**Λήψη:** [DeadMansSwitch.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DeadMansSwitch.apk)
 
 **SHA-256:** `ac7f80d0d4bfb757b8e0e4daab1ddad416749977919ae8f80a184a414a5abf3f`
 
@@ -426,7 +442,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSecsServer.apk)
+**Λήψη:** [DedSecsServer.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSecsServer.apk)
 
 **SHA-256:** `2bb35a02c60f5569a3d2afc444394e283543e26441c9e4ecc42088e35577bb86`
 
@@ -443,7 +459,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DevicesFinder.apk)
+**Λήψη:** [DevicesFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DevicesFinder.apk)
 
 **SHA-256:** `cc1cb9136729bda68271593ac2897059eb7d6ce8f8e1381661281c31b6f571ea`
 
@@ -460,7 +476,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DigitalFootprintFinder.apk)
+**Λήψη:** [DigitalFootprintFinder.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DigitalFootprintFinder.apk)
 
 **SHA-256:** `21f94d7ec37640ca4a445a7b2747b953f96858987beb5807374e838b9355baf8`
 
@@ -477,7 +493,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/SimpleWebsitesCreator.apk)
+**Λήψη:** [SimpleWebsitesCreator.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/SimpleWebsitesCreator.apk)
 
 **SHA-256:** `bcd947fefca900032a3d85cd90c5faac819ba2378aac6404bc2e292bd0a804bd`
 
@@ -494,7 +510,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/DedSecsNetwork-debug.apk)
+**Λήψη:** [DedSecsNetwork-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSecsNetwork-debug.apk)
 
 **SHA-256:** `45e0c296cbf0877fe8b80180d42a50b29db57f7e342ef9507756391c2fb1676d`
 
@@ -511,7 +527,7 @@ Download these files directly from DedSec-Project. Compatibility varies by devic
 
 **Έκδοση:** Προηγούμενη έκδοση (αυτόνομο APK)
 
-**Λήψη:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.138-test-51618035852/PhoneSpecs-debug.apk)
+**Λήψη:** [PhoneSpecs-debug.apk](https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/PhoneSpecs-debug.apk)
 
 **SHA-256:** `fd555ec3caa99f8cc7633b214867f82b528952e32218f9167e487c943fa38999`
 
