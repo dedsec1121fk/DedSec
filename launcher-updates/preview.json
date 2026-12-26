@@ -3,16 +3,30 @@
   "channel": "preview",
   "packageName": "com.dedsec.applauncher",
   "available": true,
-  "versionCode": 159,
-  "versionName": "3.3.139",
-  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.139-test-51683074561/DedSec-Launcher-3.3.139-ARM64.apk",
-  "apkSha256": "e6075c65b8ab817e4ff9c146651ffa3d4a5fca07a6e639d9ccea9daf3ec5df01",
-  "apkBytes": 573160341,
-  "publishedAt": "2026-12-25T00:15:25Z",
+  "versionCode": 160,
+  "versionName": "3.3.140",
+  "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.140-test-51932764743/DedSec-Launcher-3.3.140-ARM64.apk",
+  "apkSha256": "a64d1d95f51503a18aa2e4dd03b2fb708452999f6831e8fc6000bbf7e21ff83a",
+  "apkBytes": 573226266,
+  "publishedAt": "2026-12-26T11:02:08Z",
   "changes_en": [
-    "Reset icon positions now restores the Unstoppable Wallet shortcut in Favorites, Pre-Installed Apps and F-Droid Apps. No wallet app is installed."
+    "Choose the matching ARM version. Open Launcher Settings for screen time and clock styles. DedSec Terminal is in DedSec Tools."
   ],
   "changes_el": [
-    "Η Επαναφορά θέσεων εικονιδίων επαναφέρει τη συντόμευση του Unstoppable Wallet στα Αγαπημένα, στις Προεγκατεστημένες εφαρμογές και στον φάκελο F-Droid Apps χωρίς να εγκαθιστά την εφαρμογή."
+    "Διάλεξε τη σωστή έκδοση ARM. Άνοιξε τις ρυθμίσεις Launcher για χρόνο οθόνης και μορφή ρολογιού. Το DedSec Terminal βρίσκεται στα DedSec Tools."
+  ],
+  "variants": [
+    {
+      "abi": "arm64-v8a",
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.140-test-51932764743/DedSec-Launcher-3.3.140-ARM64.apk",
+      "apkSha256": "a64d1d95f51503a18aa2e4dd03b2fb708452999f6831e8fc6000bbf7e21ff83a",
+      "apkBytes": 573226266
+    },
+    {
+      "abi": "armeabi-v7a",
+      "apkUrl": "https://github.com/dedsec1121fk/DedSec-Project/releases/download/apps-v3.3.140-test-51932764743/DedSec-Launcher-3.3.140-ARMv7.apk",
+      "apkSha256": "a9fae20f7ea75264f29bdf62b0d82d104a12315f4744b5757868d206e9786621",
+      "apkBytes": 570903892
+    }
   ]
 }
