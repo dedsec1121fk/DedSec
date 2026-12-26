@@ -20,17 +20,19 @@ def validate_config(cfg):
     scripts=cfg['scripts']
     require(re.fullmatch(r'apps-v[0-9]+\.[0-9]+\.[0-9]+-test-[0-9]+',tag),'Unexpected tag')
     require(cfg['sourceTag']=='dedsec-launcher-'+tag[5:],'Unexpected source build')
-    require(len(rows)==31 and sum(a['platform']=='Android' for a in rows)==14 and sum(a['platform']=='Linux' for a in rows)==17,'Incomplete catalogue')
+    require(len(rows)==33 and sum(a['platform']=='Android' for a in rows)==16 and sum(a['platform']=='Linux' for a in rows)==17,'Incomplete catalogue')
     require({a['filename']:a['path'] for a in scripts}=={'Android-Savior.py':'Scripts/Developer Base/Android Savior.py','Android-Savior-el.py':'Scripts/Ελληνική Έκδοση/Βάση Προγραμματιστή/Android Savior.py'},'Unexpected scripts')
     require(len({a['filename'] for a in rows+scripts})==len(rows)+len(scripts),'Duplicate name')
     for a in rows+scripts:
         require(re.fullmatch('[a-zA-Z0-9][a-zA-Z0-9._-]+',a['filename']) and re.fullmatch('[a-f0-9]{64}',a['sha256']) and 0<a['bytes']<2**31,'Invalid file metadata')
+    require(re.fullmatch(r'dedsec-desktop-linux-v0[.]2[.]6-test-[0-9]+',cfg['linuxTag']), 'Unexpected desktop tag')
+    require([a["filename"] for a in rows[:3]]==['DedSec-Launcher-3.3.140-ARM64.apk','DedSec-Launcher-3.3.140-ARMv7.apk','DedSec-Terminal-0.1.apk'], 'Missing ARM variants or Terminal')
     for i,a in enumerate(rows):
         prefix='https://github.com/dedsec1121fk/'
-        release='Android-Apps/releases/download/'+cfg['sourceTag'] if i<5 else 'DedSec-Project/releases/download/apps-v3.3.69-test-46317401079-46313097605'
+        release='Android-Apps/releases/download/'+cfg['sourceTag'] if i<7 else 'DedSec-Project/releases/download/apps-v3.3.69-test-46317401079-46313097605'
         if a.get('platform')=='Linux':
-            release='Android-Apps/releases/download/website-test-apps-3.3.100-linux-0.2.5'
-            require(a['version']=='0.2.5' and (a['filename']=='DedSecDesktop-Linux.tar.gz' or re.fullmatch(r'dedsec-[a-z-]+_0\.2\.5_(all|amd64)\.deb',a['filename'])),'Wrong Linux package')
+            release='Android-Apps/releases/download/'+cfg['linuxTag']
+            require(a['version']=='0.2.6' and (a['filename']=='DedSecDesktop-Linux.tar.gz' or re.fullmatch(r'dedsec-[a-z-]+_0\.2\.6_(all|amd64)\.deb',a['filename'])),'Wrong Linux package')
         require(a['url']==prefix+release+'/'+a['filename'],'Unexpected source URL')
         require((a['platform']=='Android')==a['filename'].endswith('.apk'),'Wrong package type')
 
@@ -45,7 +47,7 @@ def publish():
     tag=cfg['tag']
     rows=cfg['assets']; scripts=cfg['scripts']
     def api(path):return json.loads(call('gh','api','repos/'+repo+'/'+path))
-    title='DedSec Apps '+cfg['launcherVersion']+' · ARM64'
+    title='DedSec Apps '+cfg['launcherVersion']+' · Android and Linux'
     require(tag.startswith("apps-v"+cfg["launcherVersion"]+"-test-"),"Launcher version mismatch")
     notes=Path('Apps/Release-Notes')/(cfg['launcherVersion']+'.md')
     def release():
@@ -74,7 +76,9 @@ def publish():
     def valid(item,row):
         return item and item['state']=='uploaded' and item['size']==row['bytes'] and item.get('digest')=='sha256:'+row['sha256']
     tools=Path(os.environ['ANDROID_HOME'])/'build-tools'
-    signer=sorted(tools.glob('*/apksigner'))[-1]
+    signer=tools/'36.0.0'/'apksigner'
+    if not signer.is_file():
+        run('sdkmanager', 'build-tools;36.0.0')
     with tempfile.TemporaryDirectory() as work:
         paths={}
         for i,a in enumerate(rows+scripts):
@@ -91,10 +95,17 @@ def publish():
                 require(not re.search(r'(?i)f-?droid|[.]apk(?:$|\s)|heliboard|fennec|thunderbird|com[.]termux',inventory),'Unexpected Android package in Linux '+path.name)
             if path.suffix=='.apk':
                 cert=call(signer,'verify','--print-certs',path)
-                if i<5:
+                if i<7:
                     require('8468565a2fbeabcf83725e3db0a71784c2fd0171dcf7705daef8a8a39177980d' in cert,'TEST certificate mismatch')
                     meta=call(signer.with_name('aapt'),'dump','badging',path).splitlines()[0]
                     require("versionName='"+a['version']+"'" in meta,'Version mismatch')
+                    if i<2:
+                        expected_abi=('arm64-v8a','armeabi-v7a')[i]
+                        require("name='com.dedsec.applauncher'" in meta and "versionCode='160'" in meta,'Wrong launcher identity')
+                        with zipfile.ZipFile(path) as apk:
+                            libs={entry.split('/')[1] for entry in apk.namelist() if entry.startswith("lib/") and entry.endswith(".so")}
+                            require(libs=={expected_abi},'Unexpected native ABIs')
+                    if i==2:require("name='com.dedsec.terminal'" in meta,'Wrong terminal identity')
                     print('Verified:',meta,flush=True)
             paths[path.name]=path
         archive=cfg['launcherZip']
@@ -116,7 +127,7 @@ def publish():
         if not rel:
             rel=change('POST','releases',tag_name=tag,target_commitish=os.environ['GITHUB_SHA'],
                        name=title,draft=True,prerelease=True,make_latest='false',
-                       body=notes.read_text(encoding='utf-8').strip() if notes.is_file() else 'Signed preview. Android launcher and standalone packages, both Android Savior scripts and Linux 0.2.5 packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και πακέτα Linux 0.2.5. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
+                       body=notes.read_text(encoding='utf-8').strip() if notes.is_file() else 'Signed preview. Android launcher and standalone packages, both Android Savior scripts and Linux 0.2.6 packages. Verify SHA256SUMS.txt before installing. Android emulator testing does not cover every phone. / Εφαρμογές Android, δύο εκδόσεις του script Android Savior και πακέτα Linux 0.2.6. Ελέγξτε το SHA256SUMS.txt πριν από την εγκατάσταση.')
         rid=rel['id']
         print('Release',rid,rel['tag_name'],rel['draft'],rel['prerelease'],rel['target_commitish'],flush=True)
         require(rel['name']==title,'Unexpected release title')
